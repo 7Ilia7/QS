@@ -137,3 +137,24 @@ Eight local author groups and18bounded mediaRange byte checks pass;0POST.
 Functional no-delivery demo8048 remains running; see the implementation READY and
 external freeze for exact commit/build/digests/PID. Independent affected QA follows.
 No main/server publication or real sends; existing source archives/previews preserved.
+
+# Confirmed hours and review research — 27 November 2026
+
+Local branch codex/qs-hours-instagram-20261127 starts from freshly fetched main
+4fa0013854c312a39530607b5513c73574ec624b. Contacts show Щодня 10:00–20:00;
+HairSalon openingHoursSpecification covers all seven days. Removed only the stale
+hours-awaiting phrase. Preserved the existing city-only address wording, phone,
+prices, map, design, scripts, hidden review, draft indexing guard and all private
+backend files. The brief's street address is not present in this main source;
+this hours-only change neither adds nor removes street/address facts.
+
+Three public Instagram ВІДГУКИ repost candidates are in the external selection
+artifact, with short verbatim excerpts, source link, date markers and screenshots.
+Selection/reuse approval remains pending; no reviews inserted in site/content-data.js.
+Author desktop/mobile observation and focused HTTP/source checks passed with zero
+submissions. Mock-only preview uses owned port8050; original previews preserved.
+Map blocked by unchanged local CSP is an expected preview limit, not live QA.
+Exact source/build/freeze and independent QA scope:
+operations/implementation/hours-instagram-20261127-v1/READY_FOR_QA.md.
+No push, merge, deployment, server checks or real sends. Team/cases/FAQ materials,
+independent QA, owner approval and launch acceptance remain separate pending work.
