@@ -246,3 +246,28 @@ matrix/photo reconstruction repeated. Mapping and exact freeze/READY:
 operations/implementation/four-cards-20261129-v1/READY_FOR_QA.md.
 Mock8057 PID27286 retained; old8050/51/53/55 and archives preserved.0submissions.
 Independent focused QA then owner visual review pending; no push/merge/deploy.
+
+# Four real team portraits — 29 November 2026
+
+Owner-provided Олена, Руслана, Ангеліна and Оля portraits/roles/services added
+on isolated codex/qs-real-team-20261129 from verified fresh main b3548349.
+Short Ukrainian descriptions use authorized neutral copy without invented
+qualifications. Four desktop/two tablet/one mobile cards, full-frame contain,
+mobile portrait max320px; no ready-profile technical badge.
+
+Originals preserved privately; routine downscale-only WebP90, no AI/crop/retouch,
+metadata stripped, four640x800files total130204bytes. Explicit public allowlist
+adds only these4assets. Other45existing product files/private11 exact baseline;
+calculator Master/TeamLeaderОлена, tariffs/forms/backend/4cases/hours untouched.
+
+Author desktop visual/content/order/full-image check, responsive computed layout
+at2304/900/400/320CSSpx, isolated404fallback and adjacent comparison/focus/callback
+navigation pass. Emulated responsive screenshots blank; native observation
+blocked by locked Mac, so mobile/tablet visual painting remains for independent
+QA. No claim of device/Safari/delayed-load validation.0form/provider sends.
+
+Exact build/freeze/READY and original mapping:
+operations/implementation/real-team-20261129-v1/READY_FOR_QA.md.
+Mock-only8058 PID38465 retained; disposable404fixture8059 stopped. Oldpreviews
+and archives preserved. Writer stops at freeze; independent canonicalLOCALQA
+then fresh exact owner visual approval pending. No push/merge/deploy.

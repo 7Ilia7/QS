@@ -347,7 +347,7 @@ function renderTeam(entries) {
     const known=person.id==='olena',name=text(person.name,100)||(known?'Олена':'Ім’я майстра додамо'),role=text(person.role,100)||(known?'Тімлідер':'Майстер');
     const card=node('article','team-profile'),portrait=node('div','team-portrait');
     function portraitPlaceholder(unavailable = false) {
-      portrait.replaceChildren(node('span','portrait-number','0'+(index+1)),node('span','portrait-caption',unavailable?'Фото поки недоступне. Очікуємо погоджений портрет.':'Місце для погодженого портрета'));
+      portrait.replaceChildren(node('span','portrait-number','0'+(index+1)),node('span','portrait-caption',unavailable?'Фото тимчасово недоступне.':'Місце для погодженого портрета'));
     }
     if(person.status==='ready'&&validPhoto(person.portrait)) {
       const image = contentImage(person.portrait);
@@ -356,7 +356,7 @@ function renderTeam(entries) {
       image.addEventListener('load',() => image.decode().catch(unavailable),{once:true});
       portrait.append(image);
     } else portraitPlaceholder();
-    const copy=node('div','team-copy');copy.append(draftBadge(person.status==='ready'?'Команда студії':'Профіль очікує матеріалів'),node('p','team-role',role),node('h3','',name));
+    const copy=node('div','team-copy');if(person.status!=='ready')copy.append(draftBadge('Профіль очікує матеріалів'));copy.append(node('p','team-role',role),node('h3','',name));
     const specialties=Array.isArray(person.specialties)?person.specialties.map(s=>text(s,100)).filter(Boolean).slice(0,5):[];
     if(person.status==='ready'&&specialties.length)copy.append(node('p','team-specialties',specialties.join(' · ')));
     else copy.append(node('p','team-slot','Спеціалізацію додамо після погодження.'));

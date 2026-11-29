@@ -253,3 +253,17 @@ body.case-view-open{overflow:hidden}
 @media(max-width:760px){#case-list{grid-template-columns:1fr;gap:18px}.portfolio-secondary{grid-template-columns:1fr;gap:26px}.case-view{padding:12px 16px}.case-card-caption{padding:15px 17px}.case-view-footer{justify-content:space-between;gap:14px}}
 @media(max-height:520px){.case-view{--case-chrome:190px;padding-block:8px}.case-view-header h2{font-size:22px}.case-view-help{display:none}.case-view-nav{min-height:38px}.case-view-controls input{height:24px}}
 @media(prefers-reduced-motion:reduce){.case-view,.case-card{scroll-behavior:auto;transition:none;animation:none}}
+
+/* Owner-supplied real team: compact portrait cards, whole frames and grounded copy. */
+.team-profiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.team-profiles .team-profile{display:flex;flex-direction:column}
+.team-profiles .team-portrait{flex:0 0 auto;min-height:0;aspect-ratio:4/5;padding:0;border-right:0;border-bottom:1px solid #53553e}
+.team-profiles .team-portrait:before{display:none}
+.team-profiles .team-portrait img{object-fit:contain}
+.team-profiles .team-copy{display:flex;flex-direction:column;gap:10px;padding:22px 20px;flex:1}
+.team-profiles .team-role{font-size:9px;line-height:1.6;letter-spacing:.07em}
+.team-profiles .team-copy h3{font-size:29px;margin:0 0 2px}
+.team-profiles .team-specialties{margin:0;min-height:3.2em;font-size:12px;line-height:1.6;color:#e4d7bd}
+.team-profiles .team-bio{margin:0;font-size:12px;line-height:1.75;color:#b7b5a6}
+@media(max-width:1100px){.team-profiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
+@media(max-width:760px){.team-profiles{grid-template-columns:1fr;gap:22px}.team-profiles .team-profile{width:100%;max-width:390px;justify-self:center}.team-profiles .team-portrait{max-height:320px}.team-profiles .team-copy{padding:20px}.team-profiles .team-specialties{min-height:0}}
