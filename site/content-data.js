@@ -1,4 +1,4 @@
-// Owner-editable content only; keep draft slots until real material is approved.
+// Owner-editable content only; ready material remains subject to exact local approval.
 window.qsStudioContent = {
   "schema": "qs.content.v1",
   "mode": "owner-preview",
@@ -8,14 +8,87 @@ window.qsStudioContent = {
   },
   "cases": [
     {
-      "id": "case-preview",
-      "status": "draft",
-      "title": null,
+      "id": "case-02",
+      "status": "ready",
+      "title": "Робота 1",
       "procedure": null,
       "grams": null,
       "master": null,
-      "before": null,
-      "after": null,
+      "before": {
+        "src": "img/optimized/case-02-before.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 1 — фото до, вигляд зі спини"
+      },
+      "after": {
+        "src": "img/optimized/case-02-after.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 1 — фото після, вигляд зі спини"
+      },
+      "framing": "contain"
+    },
+    {
+      "id": "case-03",
+      "status": "ready",
+      "title": "Робота 2",
+      "procedure": null,
+      "grams": null,
+      "master": null,
+      "before": {
+        "src": "img/optimized/case-03-before.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 2 — фото до, вигляд зі спини"
+      },
+      "after": {
+        "src": "img/optimized/case-03-after.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 2 — фото після, вигляд зі спини"
+      },
+      "framing": "contain"
+    },
+    {
+      "id": "case-04",
+      "status": "ready",
+      "title": "Робота 3",
+      "procedure": null,
+      "grams": null,
+      "master": null,
+      "before": {
+        "src": "img/optimized/case-04-before.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 3 — фото до, вигляд зі спини"
+      },
+      "after": {
+        "src": "img/optimized/case-04-after.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 3 — фото після, вигляд зі спини"
+      },
+      "framing": "contain"
+    },
+    {
+      "id": "case-05",
+      "status": "ready",
+      "title": "Робота 4",
+      "procedure": null,
+      "grams": null,
+      "master": null,
+      "before": {
+        "src": "img/optimized/case-05-before.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 4 — фото до, вигляд зі спини"
+      },
+      "after": {
+        "src": "img/optimized/case-05-after.webp",
+        "width": 960,
+        "height": 1200,
+        "alt": "Робота 4 — фото після, вигляд зі спини"
+      },
       "framing": "contain"
     }
   ],

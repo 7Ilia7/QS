@@ -137,3 +137,112 @@ Eight local author groups and18bounded mediaRange byte checks pass;0POST.
 Functional no-delivery demo8048 remains running; see the implementation READY and
 external freeze for exact commit/build/digests/PID. Independent affected QA follows.
 No main/server publication or real sends; existing source archives/previews preserved.
+
+# Confirmed hours and review research — 27 November 2026
+
+Local branch codex/qs-hours-instagram-20261127 starts from freshly fetched main
+4fa0013854c312a39530607b5513c73574ec624b. Contacts show Щодня 10:00–20:00;
+HairSalon openingHoursSpecification covers all seven days. Removed only the stale
+hours-awaiting phrase. Preserved the existing city-only address wording, phone,
+prices, map, design, scripts, hidden review, draft indexing guard and all private
+backend files. The brief's street address is not present in this main source;
+this hours-only change neither adds nor removes street/address facts.
+
+Three public Instagram ВІДГУКИ repost candidates are in the external selection
+artifact, with short verbatim excerpts, source link, date markers and screenshots.
+Selection/reuse approval remains pending; no reviews inserted in site/content-data.js.
+Author desktop/mobile observation and focused HTTP/source checks passed with zero
+submissions. Mock-only preview uses owned port8050; original previews preserved.
+Map blocked by unchanged local CSP is an expected preview limit, not live QA.
+Exact source/build/freeze and independent QA scope:
+operations/implementation/hours-instagram-20261127-v1/READY_FOR_QA.md.
+No push, merge, deployment, server checks or real sends. Team/cases/FAQ materials,
+independent QA, owner approval and launch acceptance remain separate pending work.
+
+# Five owner before/after pairs — 29 November 2026
+
+Isolated codex/qs-five-before-after-20261129 descends from frozen6beb4cef;
+the older source/archive/mock preview8050 remain untouched. All five owner pairs
+are retained in message order, first attachment before and second after.
+Ten metadata-free WebP assets total596280bytes (max93452),960x1200 full-frame
+contain canvases. No crop, stretch, alignment fabrication, AI retouch or upscaling.
+Originals and exact source/asset mapping are archived outside public release.
+
+Ready cards omit unknown procedure/grams/master rather than showing draft
+instructions. Neutral Робота1–5 titles, Ukrainian alt and unique range labels;
+existing comparison controls and premium style retained. Portrait frames preserve
+hair ends. Capsule aside no longer stretches to five stacked cards. Hours10–20,
+calculator/prices/phone/backend/form/noindex/map/reviews/FAQ/team unchanged.
+
+Author browser checks found the inherited early decode/lazy-image failure on
+offscreen cases3–5; fixed by waiting for actual load/error before validation.
+Retest: all five Home/End controls and images pass desktop/mobile;320px has no
+horizontal overflow; direct pointer drag changes case5 to86%. Deliberate missing
+photo produces a clear unavailable message and disables only that comparison.
+No forms or provider sends. Owned mock preview8051 PID15516 remains running;
+temporary404fixture8052 was stopped. Full freeze/build/READY and evidence pointers:
+operations/implementation/five-before-after-20261129-v1/READY_FOR_QA.md.
+Independent exact-build QA and owner review remain pending. No push/main/server
+publication; master portraits, remaining FAQ and launch inputs are separate work.
+
+# Unavailable comparison pointer correction — 29 November 2026
+
+Independent finding QS-QA-20261129-ERROR-POINTER was a real HOLD on54c30982:
+the disabled range could still be updated by tapping/dragging its error frame.
+Isolated codex/qs-comparison-error-pointer-20261129 adds only two product guards:
+ignore updates when the range is disabled, and do not capture a new pointer there.
+The shared update guard also covers pointer movement after asynchronous failure.
+
+Focused author390x844 checks: missing pair5after404 retains50/value/output/CSS
+after80%frame click,10–90%drag and disabled-range click. Healthy comparisons1–5
+still pass Home0/End100; healthy pair5frame click80/drag74 updates all three.
+All10WebP/content/order/layout and other48product files are exact parent bytes.
+Original49-file archive/54c30982 and previews8050/8051 preserved. Owned mock8053
+PID19896 retained, temporary404fixture8054 stopped;0forms/provider sends.
+New exact freeze/build/READY:
+operations/implementation/error-pointer-fix-20261129-v1/READY_FOR_QA.md.
+Independent focused retest pending; original QA HOLD is not relabelled PASS.
+No push/main/merge/deploy; owner visual approval remains separate after QA.
+
+# Compact case cards and selected-work modal — 29 November 2026
+
+Owner-requested visual revision on isolated codex/qs-compact-cases-20261129,
+descendantb8a3437. Five compact paired thumbnails now form a3desktop/2tablet/1mobile
+grid. Only the selected work opens in a native fullviewport comparison dialog:
+counter, previous/next, close/Escape, range/pointer control, explicit Tab/ShiftTab
+trap, native modal inert background, scroll lock and opener/scroll restoration.
+Photos use contain; the10source files/order/null metadata remain exact bytes.
+Existing gallery/capsules are secondary aligned content; unrelated site preserved.
+
+Per-selection AbortController/disposal clears listeners and pointer capture.
+Late image results cannot replace another selected work. Pending loads remain
+honest; actual failures disable all comparison input, and focus returns to close
+if a focused loading range becomes unavailable. No artificial alignment/retouch.
+Focused local browser checks cover all5pairs, keyboard/navigation/focus/scroll,
+actual1440/900/400/320CSS grids,320x568 and840x392modal fit, delayed switch,
+missing-image input lock and affected gallery/capsule lightboxes. Initial native
+Tab boundary issue was corrected and retested. Screenshots at browser75%zoom omit
+the emulated top-layer; native app observation confirmed mobile painting instead.
+No browser zoom setting changed. Full notes/evidence/limits and exactfreeze:
+operations/implementation/compact-cases-20261129-v1/READY_FOR_QA.md.
+Mock preview8055 PID23329 retained; temporary8056fixture stopped. Old8050/8051/8053
+and frozenarchives preserved.0forms/provider sends; no push/merge/deploy.
+Independent exact-build canonical QA, then owner visual review pending; previous
+b8a approval/QA does not approve this revision. Master portraits remain next work.
+
+# Four larger cards, original first pair hidden — 29 November 2026
+
+Owner revision on isolated codex/qs-four-larger-cards-20261129, descendant11fc.
+Only active cases and one grid declaration changed: original case01 black hoodie
+temporarily omitted, original2–5 retained in order with neutral display1–4.
+Cards now2x2desktop/one column mobile. No blank placeholder and hidden original01
+is not reachable through dialog prev/next/keyboard. Original photos remain intact.
+
+Script/dialog, other47product files, all10photo bytes and private11 unchanged.
+Focused author checks pass4cards/sources/counters1–4of4, rangeHome0/End100,
+first/last boundary clamp, native-click close/focus/exactscroll restoration,
+mobile400px one column and work4correct source/counter/close. No prior broad
+matrix/photo reconstruction repeated. Mapping and exact freeze/READY:
+operations/implementation/four-cards-20261129-v1/READY_FOR_QA.md.
+Mock8057 PID27286 retained; old8050/51/53/55 and archives preserved.0submissions.
+Independent focused QA then owner visual review pending; no push/merge/deploy.
