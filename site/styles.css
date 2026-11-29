@@ -208,3 +208,48 @@
 .case-layout:has(.case-card+.case-card) .capsule-closeup{align-self:start}
 .case-layout:has(.case-card+.case-card) .capsule-closeup>a{flex:none;min-height:0}
 .case-layout:has(.case-card+.case-card) .capsule-closeup>a img{height:auto;aspect-ratio:480/330}
+
+/* Compact owner cases; the native modal keeps the rest of the page inert. */
+#portfolio .case-layout{display:block}
+#case-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#case-list>.case-card{display:block;width:100%;height:auto;margin:0;padding:0;border:1px solid #5d5744;background:#191d16;color:#eeeadf;text-align:left;overflow:hidden}
+.case-thumb{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:8/5;background:#24281e;overflow:hidden}
+.case-thumb-half{display:block;position:relative;min-width:0;overflow:hidden}
+.case-thumb img{width:100%;height:100%;object-fit:contain}
+.case-thumb-label{position:absolute;bottom:10px;left:10px;padding:3px 8px;background:#14180ee8;color:#f1ead8;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.case-card-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 18px}
+#case-list .case-title{font:23px var(--serif);margin:0}
+.case-card-open{font-size:10px;color:#d4bd91}
+#case-list>.case-card:hover{border-color:#c5a775}
+#case-list>.case-card:focus-visible{outline:3px solid #76572e;outline-offset:4px}
+.case-thumb-error{grid-column:1/-1;align-self:center;padding:20px;font-size:12px}
+.portfolio-secondary{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:30px;margin-top:38px;align-items:start}
+.portfolio-secondary .gallery-carousel{margin-top:0;min-width:0}
+.portfolio-secondary .capsule-closeup{align-self:start}
+.portfolio-secondary .capsule-closeup>a{flex:none;min-height:0}
+.portfolio-secondary .capsule-closeup>a img{height:auto;aspect-ratio:480/330;object-fit:contain}
+body.case-view-open{overflow:hidden}
+.case-view-open .mobile-booking{display:none!important}
+.case-view{--case-chrome:230px;position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:18px clamp(16px,3vw,40px);border:0;background:#171714;color:#f1eee7;overflow:hidden}
+.case-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px}
+.case-view::backdrop{background:#171714}
+.case-view-header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.case-view-header h2{font:clamp(23px,3vw,34px) var(--serif)}
+.case-view-close{min-height:44px;min-width:92px;padding:8px 12px;border:1px solid #756344;font-size:13px}
+.case-view-body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:0}
+.case-view .comparison-frame{flex:0 1 auto;width:min(100%,calc((100dvh - var(--case-chrome)) * .8));height:auto;aspect-ratio:4/5;min-height:0;max-height:100%}
+.case-view .comparison-frame[data-paired="false"]{cursor:default}
+.case-view-controls{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 14px;width:min(540px,100%);flex-shrink:0}
+.case-view-controls .comparison-control{font-size:11px;margin:0}
+.case-view-controls .comparison-value{font-size:11px;margin:0}
+.case-view-controls input{grid-column:1/-1;width:100%;height:28px;margin:0;accent-color:#c5a775}
+.case-view-status,.case-view-help{margin:0;font-size:11px;line-height:1.4;color:#b3b0a7;text-align:center}
+.case-view-status:empty{display:none}
+.case-view-footer{display:flex;align-items:center;justify-content:center;gap:24px}
+.case-view-nav{width:48px;min-height:44px;border:1px solid #756344;font-size:22px}
+.case-view-nav:disabled{opacity:.3;cursor:default}
+.case-view-counter{min-width:60px;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
+@media(max-width:1100px){#case-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#case-list{grid-template-columns:1fr;gap:18px}.portfolio-secondary{grid-template-columns:1fr;gap:26px}.case-view{padding:12px 16px}.case-card-caption{padding:15px 17px}.case-view-footer{justify-content:space-between;gap:14px}}
+@media(max-height:520px){.case-view{--case-chrome:190px;padding-block:8px}.case-view-header h2{font-size:22px}.case-view-help{display:none}.case-view-nav{min-height:38px}.case-view-controls input{height:24px}}
+@media(prefers-reduced-motion:reduce){.case-view,.case-card{scroll-behavior:auto;transition:none;animation:none}}

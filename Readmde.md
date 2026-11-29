@@ -203,3 +203,29 @@ New exact freeze/build/READY:
 operations/implementation/error-pointer-fix-20261129-v1/READY_FOR_QA.md.
 Independent focused retest pending; original QA HOLD is not relabelled PASS.
 No push/main/merge/deploy; owner visual approval remains separate after QA.
+
+# Compact case cards and selected-work modal — 29 November 2026
+
+Owner-requested visual revision on isolated codex/qs-compact-cases-20261129,
+descendantb8a3437. Five compact paired thumbnails now form a3desktop/2tablet/1mobile
+grid. Only the selected work opens in a native fullviewport comparison dialog:
+counter, previous/next, close/Escape, range/pointer control, explicit Tab/ShiftTab
+trap, native modal inert background, scroll lock and opener/scroll restoration.
+Photos use contain; the10source files/order/null metadata remain exact bytes.
+Existing gallery/capsules are secondary aligned content; unrelated site preserved.
+
+Per-selection AbortController/disposal clears listeners and pointer capture.
+Late image results cannot replace another selected work. Pending loads remain
+honest; actual failures disable all comparison input, and focus returns to close
+if a focused loading range becomes unavailable. No artificial alignment/retouch.
+Focused local browser checks cover all5pairs, keyboard/navigation/focus/scroll,
+actual1440/900/400/320CSS grids,320x568 and840x392modal fit, delayed switch,
+missing-image input lock and affected gallery/capsule lightboxes. Initial native
+Tab boundary issue was corrected and retested. Screenshots at browser75%zoom omit
+the emulated top-layer; native app observation confirmed mobile painting instead.
+No browser zoom setting changed. Full notes/evidence/limits and exactfreeze:
+operations/implementation/compact-cases-20261129-v1/READY_FOR_QA.md.
+Mock preview8055 PID23329 retained; temporary8056fixture stopped. Old8050/8051/8053
+and frozenarchives preserved.0forms/provider sends; no push/merge/deploy.
+Independent exact-build canonical QA, then owner visual review pending; previous
+b8a approval/QA does not approve this revision. Master portraits remain next work.
