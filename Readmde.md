@@ -184,3 +184,22 @@ temporary404fixture8052 was stopped. Full freeze/build/READY and evidence pointe
 operations/implementation/five-before-after-20261129-v1/READY_FOR_QA.md.
 Independent exact-build QA and owner review remain pending. No push/main/server
 publication; master portraits, remaining FAQ and launch inputs are separate work.
+
+# Unavailable comparison pointer correction — 29 November 2026
+
+Independent finding QS-QA-20261129-ERROR-POINTER was a real HOLD on54c30982:
+the disabled range could still be updated by tapping/dragging its error frame.
+Isolated codex/qs-comparison-error-pointer-20261129 adds only two product guards:
+ignore updates when the range is disabled, and do not capture a new pointer there.
+The shared update guard also covers pointer movement after asynchronous failure.
+
+Focused author390x844 checks: missing pair5after404 retains50/value/output/CSS
+after80%frame click,10–90%drag and disabled-range click. Healthy comparisons1–5
+still pass Home0/End100; healthy pair5frame click80/drag74 updates all three.
+All10WebP/content/order/layout and other48product files are exact parent bytes.
+Original49-file archive/54c30982 and previews8050/8051 preserved. Owned mock8053
+PID19896 retained, temporary404fixture8054 stopped;0forms/provider sends.
+New exact freeze/build/READY:
+operations/implementation/error-pointer-fix-20261129-v1/READY_FOR_QA.md.
+Independent focused retest pending; original QA HOLD is not relabelled PASS.
+No push/main/merge/deploy; owner visual approval remains separate after QA.

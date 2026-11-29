@@ -257,10 +257,10 @@ function renderCases(entries) {
     const label=node('label','comparison-control',paired?'Порівняння до та після — робота '+(index+1):'Положення межі порівняння');
     const range=node('input');range.type='range';range.min='0';range.max='100';range.step='1';range.value='50';range.id='case-range-'+index;label.htmlFor=range.id;
     const position=node('output','comparison-value','50%');position.htmlFor=range.id;
-    function compare(value){const v=Math.max(0,Math.min(100,value));range.value=String(v);frame.style.setProperty('--comparison',v+'%');range.setAttribute('aria-valuetext',v+'% фото до');position.textContent=v+'%';}
+    function compare(value){if(range.disabled)return;const v=Math.max(0,Math.min(100,value));range.value=String(v);frame.style.setProperty('--comparison',v+'%');range.setAttribute('aria-valuetext',v+'% фото до');position.textContent=v+'%';}
     range.addEventListener('input',()=>compare(Number(range.value)));
     const move=event=>{const r=frame.getBoundingClientRect();compare(Math.round((event.clientX-r.left)/r.width*100));};
-    frame.addEventListener('pointerdown',event=>{if(event.button!==0)return;frame.setPointerCapture(event.pointerId);move(event);});
+    frame.addEventListener('pointerdown',event=>{if(event.button!==0||range.disabled)return;frame.setPointerCapture(event.pointerId);move(event);});
     frame.addEventListener('pointermove',event=>{if(frame.hasPointerCapture(event.pointerId))move(event);});
     frame.addEventListener('pointerup',event=>{if(frame.hasPointerCapture(event.pointerId))frame.releasePointerCapture(event.pointerId);});
     card.append(frame,label,range,position);
