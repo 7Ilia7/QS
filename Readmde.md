@@ -158,3 +158,29 @@ Exact source/build/freeze and independent QA scope:
 operations/implementation/hours-instagram-20261127-v1/READY_FOR_QA.md.
 No push, merge, deployment, server checks or real sends. Team/cases/FAQ materials,
 independent QA, owner approval and launch acceptance remain separate pending work.
+
+# Five owner before/after pairs — 29 November 2026
+
+Isolated codex/qs-five-before-after-20261129 descends from frozen6beb4cef;
+the older source/archive/mock preview8050 remain untouched. All five owner pairs
+are retained in message order, first attachment before and second after.
+Ten metadata-free WebP assets total596280bytes (max93452),960x1200 full-frame
+contain canvases. No crop, stretch, alignment fabrication, AI retouch or upscaling.
+Originals and exact source/asset mapping are archived outside public release.
+
+Ready cards omit unknown procedure/grams/master rather than showing draft
+instructions. Neutral Робота1–5 titles, Ukrainian alt and unique range labels;
+existing comparison controls and premium style retained. Portrait frames preserve
+hair ends. Capsule aside no longer stretches to five stacked cards. Hours10–20,
+calculator/prices/phone/backend/form/noindex/map/reviews/FAQ/team unchanged.
+
+Author browser checks found the inherited early decode/lazy-image failure on
+offscreen cases3–5; fixed by waiting for actual load/error before validation.
+Retest: all five Home/End controls and images pass desktop/mobile;320px has no
+horizontal overflow; direct pointer drag changes case5 to86%. Deliberate missing
+photo produces a clear unavailable message and disables only that comparison.
+No forms or provider sends. Owned mock preview8051 PID15516 remains running;
+temporary404fixture8052 was stopped. Full freeze/build/READY and evidence pointers:
+operations/implementation/five-before-after-20261129-v1/READY_FOR_QA.md.
+Independent exact-build QA and owner review remain pending. No push/main/server
+publication; master portraits, remaining FAQ and launch inputs are separate work.

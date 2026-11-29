@@ -246,7 +246,7 @@ function renderCases(entries) {
     item=item&&typeof item==='object'?item:{};
     const paired=item.status==='ready'&&validPhoto(item.before)&&validPhoto(item.after)&&item.before.width===item.after.width&&item.before.height===item.after.height;
     const card=node('article','case-card');
-    card.append(draftBadge(paired?'Погоджені матеріали кейсу':'Макет кейсу · очікуємо пару фото'));
+    if(!paired)card.append(draftBadge('Макет кейсу · очікуємо пару фото'));
     card.append(node('h3','case-title',paired?(text(item.title,120)||'Порівняння до / після'):'Ваша наступна історія.'));
     const frame=node('div','comparison-frame');frame.style.setProperty('--comparison','50%');frame.dataset.paired=String(Boolean(paired));
     const after=node('div','comparison-layer comparison-after'),before=node('div','comparison-layer comparison-before');
@@ -254,7 +254,7 @@ function renderCases(entries) {
     else{before.append(node('span','comparison-placeholder','Місце для фото «до»'));after.append(node('span','comparison-placeholder','Місце для фото «після»'));}
     frame.append(after,before,node('span','comparison-label comparison-label-before','ДО'),node('span','comparison-label comparison-label-after','ПІСЛЯ'));
     const divider=node('span','comparison-divider');divider.setAttribute('aria-hidden','true');divider.append(node('span','','↔'));frame.append(divider);
-    const label=node('label','comparison-control','Положення межі порівняння');
+    const label=node('label','comparison-control',paired?'Порівняння до та після — робота '+(index+1):'Положення межі порівняння');
     const range=node('input');range.type='range';range.min='0';range.max='100';range.step='1';range.value='50';range.id='case-range-'+index;label.htmlFor=range.id;
     const position=node('output','comparison-value','50%');position.htmlFor=range.id;
     function compare(value){const v=Math.max(0,Math.min(100,value));range.value=String(v);frame.style.setProperty('--comparison',v+'%');range.setAttribute('aria-valuetext',v+'% фото до');position.textContent=v+'%';}
@@ -266,12 +266,24 @@ function renderCases(entries) {
     card.append(frame,label,range,position);
     if(!paired)card.append(node('p','case-disclosure','Це місце для майбутнього кейсу, а не результат клієнта. Наявні роботи студії — нижче.'));
     const meta=node('dl','case-meta');
-    const masterLabel=item.master==='olena'?'Тімлідер Олена':item.master==='master'?'Майстер':'Очікуємо дані';
-    for(const [key,value] of [['Процедура',text(item.procedure,160)||'Очікуємо дані'],['Вага',Number.isFinite(item.grams)&&item.grams>0?item.grams+' г':'Очікуємо дані'],['Майстер',masterLabel]]){
+    const masterLabel=item.master==='olena'?'Тімлідер Олена':item.master==='master'?'Майстер':'';
+    for(const [key,value] of [['Процедура',text(item.procedure,160)],['Вага',Number.isFinite(item.grams)&&item.grams>0?item.grams+' г':''],['Майстер',masterLabel]]){
+      if(paired&&!value)continue;
       const row=node('div');row.append(node('dt','',key),node('dd','',paired?value:'Очікуємо дані'));meta.append(row);
     }
-    card.append(meta);list.append(card);
-    if(paired){const imgs=[...frame.querySelectorAll('img')];Promise.all(imgs.map(img=>img.decode())).then(()=>{if(imgs.some(img=>Math.abs(img.naturalWidth/img.naturalHeight-item.before.width/item.before.height)>.001))throw Error('frame');}).catch(()=>{frame.dataset.paired='false';frame.replaceChildren(node('p','comparison-error','Пару фото не вдалося показати з однаковим кадруванням. Потрібно уточнити матеріали.'));range.disabled=true;});}
+    if(meta.childElementCount)card.append(meta);list.append(card);
+    if(paired){
+      // Offscreen lazy images may not have started a request yet. Validate on load,
+      // rather than treating an early decode() rejection as a broken owner pair.
+      const loaded=img=>new Promise((resolve,reject)=>{
+        const cleanup=()=>{img.removeEventListener('load',check);img.removeEventListener('error',failed);};
+        const check=()=>{cleanup();if(img.naturalWidth>0&&Math.abs(img.naturalWidth/img.naturalHeight-item.before.width/item.before.height)<=.001)resolve();else reject(Error('frame'));};
+        const failed=()=>{cleanup();reject(Error('image'));};
+        if(img.complete){check();return;}
+        img.addEventListener('load',check,{once:true});img.addEventListener('error',failed,{once:true});
+      });
+      Promise.all([...frame.querySelectorAll('img')].map(loaded)).catch(()=>{frame.dataset.paired='false';frame.replaceChildren(node('p','comparison-error','Фото тимчасово недоступні. Спробуйте оновити сторінку.'));range.disabled=true;});
+    }
   });
 }
 function renderTeam(entries) {

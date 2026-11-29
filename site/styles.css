@@ -201,3 +201,10 @@
 @media(prefers-reduced-motion:reduce){#gallery{scroll-behavior:auto}}
 @media(forced-colors:active){#calc-master{appearance:auto;background-image:none}}
 .hero .actions{grid-auto-rows:1fr}.video-details>summary>span{font-size:0}.video-details>summary>span:after{content:'+';font-size:18px}.video-details[open]>summary>span:after{content:'−'}
+
+/* Owner pairs retain complete portrait frames and their original camera differences. */
+.comparison-frame[data-paired="true"]{aspect-ratio:4/5}
+.case-layout:has(.case-card+.case-card){align-items:start}
+.case-layout:has(.case-card+.case-card) .capsule-closeup{align-self:start}
+.case-layout:has(.case-card+.case-card) .capsule-closeup>a{flex:none;min-height:0}
+.case-layout:has(.case-card+.case-card) .capsule-closeup>a img{height:auto;aspect-ratio:480/330}
