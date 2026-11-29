@@ -211,7 +211,7 @@
 
 /* Compact owner cases; the native modal keeps the rest of the page inert. */
 #portfolio .case-layout{display:block}
-#case-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#case-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 #case-list>.case-card{display:block;width:100%;height:auto;margin:0;padding:0;border:1px solid #5d5744;background:#191d16;color:#eeeadf;text-align:left;overflow:hidden}
 .case-thumb{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:8/5;background:#24281e;overflow:hidden}
 .case-thumb-half{display:block;position:relative;min-width:0;overflow:hidden}

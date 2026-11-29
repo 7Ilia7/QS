@@ -229,3 +229,20 @@ Mock preview8055 PID23329 retained; temporary8056fixture stopped. Old8050/8051/8
 and frozenarchives preserved.0forms/provider sends; no push/merge/deploy.
 Independent exact-build canonical QA, then owner visual review pending; previous
 b8a approval/QA does not approve this revision. Master portraits remain next work.
+
+# Four larger cards, original first pair hidden — 29 November 2026
+
+Owner revision on isolated codex/qs-four-larger-cards-20261129, descendant11fc.
+Only active cases and one grid declaration changed: original case01 black hoodie
+temporarily omitted, original2–5 retained in order with neutral display1–4.
+Cards now2x2desktop/one column mobile. No blank placeholder and hidden original01
+is not reachable through dialog prev/next/keyboard. Original photos remain intact.
+
+Script/dialog, other47product files, all10photo bytes and private11 unchanged.
+Focused author checks pass4cards/sources/counters1–4of4, rangeHome0/End100,
+first/last boundary clamp, native-click close/focus/exactscroll restoration,
+mobile400px one column and work4correct source/counter/close. No prior broad
+matrix/photo reconstruction repeated. Mapping and exact freeze/READY:
+operations/implementation/four-cards-20261129-v1/READY_FOR_QA.md.
+Mock8057 PID27286 retained; old8050/51/53/55 and archives preserved.0submissions.
+Independent focused QA then owner visual review pending; no push/merge/deploy.
