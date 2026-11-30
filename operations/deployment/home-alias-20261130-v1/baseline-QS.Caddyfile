@@ -1,0 +1,40 @@
+qshair.com.ua, quality-service-hair.165-245-223-138.sslip.io {
+    @forms path /api/forms /api/forms/status /api/forms/capabilities
+    handle @forms {
+        request_body {
+            max_size 8192
+        }
+        header Cache-Control "no-store"
+        reverse_proxy 127.0.0.1:8787 {
+            header_up X-Forwarded-For {remote_host}
+            header_up -Forwarded
+            header_up -X-Real-IP
+            transport http {
+                dial_timeout 2s
+                response_header_timeout 12s
+                read_timeout 12s
+                write_timeout 10s
+            }
+        }
+    }
+    handle /api/* {
+        respond 404
+    }
+    handle {
+        root * /srv/hair-sites/qc/current
+        encode zstd gzip
+        file_server
+    }
+    log {
+        output discard
+    }
+    handle_errors {
+        header Content-Type application/json
+        header Cache-Control no-store
+        respond "{\"error\":\"proxy_unavailable\",\"retry_safe\":false}" 502
+    }
+}
+
+www.qshair.com.ua {
+    redir https://qshair.com.ua{uri} 308
+}

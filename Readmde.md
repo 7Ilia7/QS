@@ -538,6 +538,20 @@ at freeze. Global section/team vertical spacing belongs separate next task;
 root combines successor before canonical independent QA and owner visual review.
 0submissions/localCRMrequired/externalnotificationsdisabled; no publication.
 
+## Local /home Caddy alias candidate — 30 November 2026
+
+Exact published base 36ea7002, isolated codex/qs-home-alias-local-20261130-v1.
+Fresh normal-TLS GET: root/privacy 200, home/home-slash 502. Retained QS
+file_server/error policy reproduces the failure on local native Caddy 2.6.2.
+New exact alias handler returns 308 to / preserving query; 41 local HTTP
+checks and four owned Chrome checks pass, actual desktop/mobile site painted.
+All 57 published product source hashes unchanged. No server writes, push,
+merge/deploy, forms, Google/Telegram or private state access. Local 8071 stays
+running with analytics/forms isolated. Candidate diff, reproduction and future
+activation/rollback plan: operations/deployment/home-alias-20261130-v1/README.md.
+External freeze/READY bind exact local commit; independent QA and owner review
+pending. Public /home remains 502 until separately authorized config activation.
+
 # Balanced section vertical spacing — 30 November 2026
 
 Owner requested closer team top/bottom and a review of large section gaps.
