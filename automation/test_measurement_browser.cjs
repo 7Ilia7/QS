@@ -7,7 +7,7 @@ function environment(enabled=false,preview=false){
  if(preview)Object.assign(config,{mode:'local_preview',origin:'http://127.0.0.1:8068',preview:true});
  const values=new Map();const storage={getItem:k=>values.get(k)||null,setItem:(k,v)=>values.set(k,String(v))};
  let loads=0,reloads=0;const tags=[];
- const n=()=>({addEventListener(name,fn){this[name]=fn;},setAttribute(){},append(){},focus(){},showModal(){},close(){this.closeHandler?.();},remove(){this.removed=true;}});
+ const n=()=>({classList:{add(){},remove(){}},addEventListener(name,fn){this[name]=fn;},setAttribute(){},append(){},focus(){},showModal(){},close(){this.closeHandler?.();},remove(){this.removed=true;}});
  const analytics=n(),ads=n(),availability=n(),feedback=n(),deny=n(),save=n(),close=n(),link=n();
  deny.dataset={choice:'deny'};save.dataset={choice:'save'};close.dataset={choice:'close'};
  const dialog=n();dialog.querySelector=s=>({'#consent-analytics':analytics,'#consent-ads':ads,'#consent-availability':availability,'.consent-feedback':feedback,'[data-choice=deny]':deny}[s]);dialog.querySelectorAll=()=>[deny,save,close];

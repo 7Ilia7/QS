@@ -38,19 +38,27 @@
     send:(event,params)=>{const payload={...params,send_to:id,page_location:safePage,page_referrer:''};window.gtag?.('event',event,payload);previewEvent('event_mock',{event,params:payload});}});
   window.qsMeasurement={confirmedDelivery:core.confirmedDelivery};
   const dialog=document.createElement('dialog');dialog.className='consent-panel';dialog.setAttribute('aria-labelledby','consent-title');
-  dialog.innerHTML='<h2 id="consent-title">Ваш вибір приватності</h2><p>Сайт, калькулятор і заявка працюють без необов’язкової аналітики.</p><p id="consent-availability"></p><label><input id="consent-analytics" type="checkbox"> Аналітика Google: перегляди та взаємодія із сайтом</label><label><input id="consent-ads" type="checkbox"> Оцінювання результатів реклами Google</label><p>Імена, телефони й текст заявки не надсилаємо в аналітику. Розрахунок не є оплатою. Уже надіслані дані не видаляються після відкликання згоди.</p><p><a href="privacy.html">Докладніше про конфіденційність</a></p><p class="consent-feedback" role="status"></p><div class="consent-actions"><button type="button" data-choice="deny">Лише необхідні</button><button type="button" data-choice="save">Зберегти вибір</button><button type="button" data-choice="close">Закрити</button></div>';
+  dialog.innerHTML=`<div class="consent-header"><h2 id="consent-title">Ваш вибір приватності</h2><button type="button" class="consent-close" data-choice="close" aria-label="Закрити налаштування приватності"><span aria-hidden="true">×</span></button></div><div class="consent-body"><p class="consent-intro">Сайт, калькулятор і заявка доступні без аналітики.</p><label class="consent-choice"><span><strong>Аналітика Google</strong><span id="consent-analytics-hint">Перегляди та взаємодія із сайтом.</span></span><input id="consent-analytics" type="checkbox" role="switch" aria-describedby="consent-analytics-hint"></label><label class="consent-choice" ${config?.measurement?.ads_import_approved===true?'':'hidden'}><span><strong>Результати реклами Google</strong></span><input id="consent-ads" type="checkbox" role="switch"></label><p id="consent-availability"></p><details class="consent-details"><summary>Про дані та згоду</summary><p>Імена, телефони й текст заявки не надсилаємо в аналітику. Розрахунок не є оплатою. Уже надіслані дані не видаляються після відкликання згоди.</p><a href="privacy.html">Політика конфіденційності <span aria-hidden="true">↗</span></a></details><p class="consent-feedback" role="status"></p></div><div class="consent-actions"><button type="button" data-choice="deny">Лише необхідні</button><button type="button" data-choice="save">Зберегти вибір</button></div>`;
   document.body.append(dialog);
   const analytics=dialog.querySelector('#consent-analytics'),ads=dialog.querySelector('#consent-ads');
   const button=document.createElement('button');button.type='button';button.className='privacy-settings text-link';button.textContent='Налаштування приватності';
   (document.querySelector('.footer__inner')||document.body).append(button);
   function open(){
     opener=document.activeElement;const state=core.state();analytics.checked=state.analytics;ads.checked=state.ads;analytics.disabled=!state.ready;ads.disabled=!state.ready||!config.measurement.ads_import_approved||!analytics.checked;
-    dialog.querySelector('#consent-availability').textContent=state.ready?'Аналітика працюватиме лише після вашого дозволу. Вибір можна змінити тут у будь-який час.':'Необов’язкова аналітика та реклама зараз вимкнені.';
-    dialog.showModal();dialog.querySelector('[data-choice=deny]').focus();
+    dialog.querySelector('#consent-availability').textContent=state.ready?'Змінити або відкликати згоду можна в налаштуваннях приватності внизу сайту.':'Необов’язкова аналітика та реклама зараз вимкнені.';
+    dialog.showModal();document.body.classList.add('consent-open');dialog.querySelector('[data-choice=deny]').focus();
   }
   analytics.addEventListener('change',()=>{ads.disabled=!analytics.checked||!config.measurement.ads_import_approved;if(ads.disabled)ads.checked=false;});
   button.addEventListener('click',open);
-  dialog.addEventListener('close',()=>opener?.focus({preventScroll:true}));
+  dialog.addEventListener('close',()=>{document.body.classList.remove('consent-open');opener?.focus({preventScroll:true});});
+  // Keep keyboard navigation inside the decision, including embedded previews.
+  dialog.addEventListener('keydown',event=>{
+    if(event.key!=='Tab')return;
+    const controls=[...dialog.querySelectorAll('button:not([disabled]),input:not([disabled]),summary,a[href]')].filter(node=>node.getClientRects().length);
+    const first=controls[0],last=controls[controls.length-1];
+    if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}
+    else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
+  });
   dialog.querySelectorAll('[data-choice]').forEach(b=>b.addEventListener('click',()=>{
     if(b.dataset.choice==='close'){dialog.close();return;}
     if(!core.choose(b.dataset.choice==='save'&&analytics.checked,b.dataset.choice==='save'&&ads.checked)){

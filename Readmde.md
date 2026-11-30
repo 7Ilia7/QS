@@ -1,5 +1,33 @@
 # Local visual option B — 2 November 2026
 
+## Privacy dialog Night Luxury — 30 November 2026, v3 LOCAL
+
+Owner requested ONLY a new privacy window; other6ca81ed visuals approved unchanged.
+Isolated codex/qs-consent-night-luxury-20261130-v3 off6ca81eddd7ca5970082e6b5feca056a82fa4e19f.
+Only public consent.css and dialog markup/interaction in measurement.js changed.
+Olive-black/ivory/brass, editorial serif heading, one native accessible analytics
+switch, two48px side-by-side actions, labelled close icon, native details for
+privacy meaning. Dormant unapproved advertising switch hidden; underlying denied
+config unchanged. Explicit Tab boundary trap and body scroll lock/unlock preserve
+native modal/Escape/footer focus restoration. Consent core/event delivery unchanged.
+
+Dedicated safe mock http://127.0.0.1:8069/__owner PID72052 retained;8068 and every
+older preview/archive untouched. Only owner runtime config differs from exact
+production files under /release/. Google/provider/formsPOST0. Test-only consent
+key removed on owned8069 so owner sees fresh banner; no other origin cleared.
+Author390/1440/320short UI, shared privacy page, refusal/unchecked-save/opt-in/revoke,
+Tab/Escape/focus/scroll checks PASS;10core/form and7adapter groups PASS. Initial
+native iframe Tab escape corrected and retested; broad network capture was
+truncated, so separate complete focused capture all16HTTP local is supplied.
+All55other payload members incl11private/33media/core/forms/config/SEO exact6ca.
+Indexing remains OFF and ad collection denied. Coordinator reports external Ads
+setup/import-secondary/auto-tagging and GA4-SC link; no account verification or
+site activation here. Scope/copy/readiness/limitations and before-after table:
+operations/implementation/consent-modal-20261130-v3/READY_FOR_QA.md.
+Frozen exact build then independent canonical QA and new owner review pending.
+No push/PR/merge/deploy/public site access/providers/messages. Local CRM only,
+service notifications disabled; source writer stops after freeze.
+
 ## Permanent domain / GA4 owner candidate — 30 November 2026, v2
 
 Latest LOCAL candidate: codex/qs-permanent-domain-ga4-preview-20261130-v2,
