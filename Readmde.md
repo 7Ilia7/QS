@@ -246,3 +246,185 @@ matrix/photo reconstruction repeated. Mapping and exact freeze/READY:
 operations/implementation/four-cards-20261129-v1/READY_FOR_QA.md.
 Mock8057 PID27286 retained; old8050/51/53/55 and archives preserved.0submissions.
 Independent focused QA then owner visual review pending; no push/merge/deploy.
+
+# Four real team portraits — 29 November 2026
+
+Owner-provided Олена, Руслана, Ангеліна and Оля portraits/roles/services added
+on isolated codex/qs-real-team-20261129 from verified fresh main b3548349.
+Short Ukrainian descriptions use authorized neutral copy without invented
+qualifications. Four desktop/two tablet/one mobile cards, full-frame contain,
+mobile portrait max320px; no ready-profile technical badge.
+
+Originals preserved privately; routine downscale-only WebP90, no AI/crop/retouch,
+metadata stripped, four640x800files total130204bytes. Explicit public allowlist
+adds only these4assets. Other45existing product files/private11 exact baseline;
+calculator Master/TeamLeaderОлена, tariffs/forms/backend/4cases/hours untouched.
+
+Author desktop visual/content/order/full-image check, responsive computed layout
+at2304/900/400/320CSSpx, isolated404fallback and adjacent comparison/focus/callback
+navigation pass. Emulated responsive screenshots blank; native observation
+blocked by locked Mac, so mobile/tablet visual painting remains for independent
+QA. No claim of device/Safari/delayed-load validation.0form/provider sends.
+
+Exact build/freeze/READY and original mapping:
+operations/implementation/real-team-20261129-v1/READY_FOR_QA.md.
+Mock-only8058 PID38465 retained; disposable404fixture8059 stopped. Oldpreviews
+and archives preserved. Writer stops at freeze; independent canonicalLOCALQA
+then fresh exact owner visual approval pending. No push/merge/deploy.
+
+# Remove obsolete secondary gallery from team candidate — 30 November 2026
+
+Owner requested removal of the OLD three-photo carousel and adjacent capsule
+close-up below the NEW four before/after cards. Deleted their HTML rather than
+commenting it; removed dedicated gallery/lightbox handlers and secondary-row
+layout rules. Unconditional galleryTrack access removed with the obsolete code
+so later case/team initialization remains functional. Git retains restoration.
+
+Isolated descendant of owner-liked d37c5eb on
+codex/qs-team-without-secondary-gallery-20261130, same pending team feature.
+New four comparisons/fullscreen and all four real team profiles preserved.
+Other50 product files/private11/33media bytes and allowlist exact; no assets
+deleted or re-encoded, calculator/prices/backend/forms/hours unchanged.
+
+Author desktop confirms no old row/controls/empty area and normal38px gap to
+retained videos. Case1/range50→51/Escape/focus pass. Mobile400CSSpx confirms
+one column/no overflow/no old nodes, case4 opens4/4 and returns focus on close.
+Four portraits/copy preserved, no JS errors captured. Mobile screenshot painting
+unverified because viewport capture blank; independent visual check remains.
+
+New mock-only preview8060 PID85639 retained; old d37 freeze/8058 preserved.
+Full exact archive/freeze/READY:
+operations/implementation/remove-secondary-gallery-20261130-v1/READY_FOR_QA.md.
+Writer stops at freeze; canonical focused QA then refreshed owner review pending.
+0submissions; local CRM required/external notifications disabled. No push/PR,
+merge/deploy/server/settings changes.
+
+# Remove trust/public sources section — 30 November 2026
+
+Owner requested entire “Довіра / відкриті джерела” section removal from current
+a2cfee5 combined team candidate. Deleted section HTML, exclusive review renderer
+and call, and dedicated trust/review CSS. Shared badges/FAQ and hidden private
+review form preserved. Isolated descendant codex/qs-team-without-trust-20261130;
+same pending feature, previous archives/previews unchanged.
+
+Other50product files/private11/all33media and allowlist exact. Four team profiles,
+four comparisons, videos, calculator/prices/backend/forms/hours unchanged.
+Author source/HTTP checks and desktop/mobile DOM confirm no trust nodes or dead
+anchors, steps directly adjacent FAQ, no overflow,4cases/4team/5FAQ.
+Comparison work1 opened1/4; close/focus/range unverified after Chrome disconnected.
+Screenshot timeout/blank capture means visual painting NOT verified; independent
+focused QA must cover desktop/mobile continuity and comparison closing/focus.
+
+Full exact source/archive/freeze/READY:
+operations/implementation/remove-trust-20261130-v1/READY_FOR_QA.md.
+New mock-only8061 PID94193 retained, old8060/8058 and all archives preserved.
+Writer stops at freeze; canonical focused QA then refreshed owner review pending.
+0submissions; external notifications disabled/localCRMrequired; no publication,
+push/PR/merge/deploy/provider/settings changes.
+
+# Portfolio photo/video spacing — 30 November 2026
+
+Owner screenshot requested thinner dark fields in case photo pairs, shorter
+caption bars and no video side matte. Portfolio-only CSS appended on isolated
+codex/qs-portfolio-media-spacing-20261130 from095b9dc. Frozen photo-manifest
+content bounds now hide only earlier solid padding via CSS; every supplied photo
+pixel remains. Thumbnail heights follow actual pair proportions;2px seam,
+caption44px desktop/41mobile. Fullscreen viewer remains exact.
+
+Videos use actual720x1280 /700x1280 proportions and max320px3/2/1grid,
+native controls/manualPlay retained. Real local Play advances then pauses.
+Author desktop visual,3456/900/400/320responsive geometry/no overflow and mobile
+work4/range51/Escape/openerfocus pass. Mobile device/Safari/dedicated screenshot
+not run.52otherproductfiles/private11/all33media/allowlist/HTML/JS exact.
+
+Fourteam/portrait padding intentionally unchanged for separate next assignment.
+Root combines that follow-up before independent canonical QA and owner review.
+Full exact build/freeze/READY:
+operations/implementation/portfolio-spacing-20261130-v1/READY_FOR_QA.md.
+Mock8062PID98359 retained; old8061/8060/8058 and all archives preserved.
+Writer stops after freeze;0submissions;localCRMrequired/externalnotifications
+disabled; no push/PR/merge/deploy/provider/settings changes.
+
+# Fix portrait canvas overflow after independent HOLD — 30 November 2026
+
+Canonical QA508960 confirmed QS-QA-20261130-TEAM-MATTE-OVERFLOW on exactd3a67e4:
+content projection was correct but wrapper overflow remained visible, so technical
+canvas still painted/hit outside. Prior QA/HOLD/source/archive preserved.
+Isolated codex/qs-team-portrait-overflow-fix-20261130 adds only overflow:hidden to
+the calculated portrait wrapper. No geometry/media/layout/copy changes.
+
+Author real1440/390 checks all4portraits and900/320Оля: outside2px no img,
+inside1px correct img; computedoverflowhidden, nonblank desktop/mobile screenshots,
+full realphoto bounds/ratio unchanged. One404Руслана caption remains inside/
+text readable/other3photosload;320viewer/range51/Escape/focus/unlock pass.
+Other52productfiles/private11/all33media/allowlist and allotherCSS exact.
+
+New fullbuild/freeze/READY:
+operations/implementation/team-overflow-fix-20261130-v1/READY_FOR_QA.md.
+Mock8064PID5483 retained; temporary8065PID5841 stopped, tenoldpreviews/HOLD intact.
+Sourcewriter stops at freeze; root routes exact focused canonical retest plus
+affected regression. Old QA HOLD not relabelled; ownerreview stillpending.
+0submissions/localCRMrequired/externalnotificationsdisabled; no publication,
+push/PR/merge/deploy/provider/settings/shared-service changes.
+
+# Flush team portrait framing; final combined candidate — 30 November 2026
+
+Owner requested removal of small technical fields around team photos. CSS-only
+team rules appended on isolated codex/qs-team-portrait-padding-20261130 from
+7a1a4f2; previous portfolio/video spacing retained exact. Hash-matched original
+640x800 portrait content bounds619/622/616/610 now fill their natural wrappers.
+Only added side padding hidden; no genuine photo pixels cropped, no stretching,
+AI/retouch/re-encoding. Names/roles/bios/order and underlying bytes unchanged.
+
+Mobile card max320px, full portrait409–417px at400CSSpx to avoid shallow-box
+letterboxing/hair crop. Real desktop/mobile screenshots, lazy4photo loading,
+900/400/320responsive nooverflow and edge geometry<0.1px pass. Final320CSSpx
+work1/range51/Escape/openerfocus/scrollunlock pass.52otherproductfiles/private11/
+all33media/allowlist/HTML/JS exact; trust/oldgallery remain absent.
+
+Final combined READY/freeze/fullbuild:
+operations/implementation/team-padding-20261130-v1/READY_FOR_QA.md.
+Includes portfolio/video parent evidence, final geometry/interactions and exact
+scope for ONE independent canonical QA then exact owner review. Failure fixture/
+device/Safari not rerun; independent negative/manualPlay checks requested.
+Mock8063PID350 retained, old8062 and all previous archives/previews preserved.
+Source writer stops at freeze;0submissions;localCRMrequired/externalnotifications
+disabled; no push/PR/merge/deploy/provider/settings changes.
+
+# Equal case cards and full-width video grid — 30 November 2026
+
+Owner rejected variable case heights. Isolated descendant of5f88 adds portfolio/
+video CSS only: equal4:3paired thumbnails/common footer and full-width equal9:16
+video cards,3/2/1columns. Modest centered thumbnail cropping; full originals remain
+in fullscreen. All33media bytes/private11/other52productfiles preserved.
+
+Author actual1440/900/390/320 equal geometry/no overflow/caption fit; native
+desktop/mobile screenshots inspected.390work4full originals/range51/Escape/
+openerfocus and manual nativevideo time advance/pause pass. Team clipping and
+removed trust/oldgallery retained. No full historical/404/device/Safari replay.
+
+READY operations/implementation/equal-media-20261130-v1/READY_FOR_QA.md;
+external exact freeze/full archive/public allowlist/payload retained. Mock8065
+PID10682 remains; eleven old previews/tabs/archives preserved. Source writer stops
+at freeze. Global section/team vertical spacing belongs separate next task;
+root combines successor before canonical independent QA and owner visual review.
+0submissions/localCRMrequired/externalnotificationsdisabled; no publication.
+
+# Balanced section vertical spacing — 30 November 2026
+
+Owner requested closer team top/bottom and a review of large section gaps.
+Isolated codex/qs-section-vertical-spacing-20261130 from exact1e3dd6f adds only
+landing CSS spacing: general72pxdesktop/44mobile, team64/40, closer about/services,
+section headers/steps/map. Compact hero and sticky/header/footer clearance retained.
+
+Author actual1440/390 before/after metrics and native nonblank screenshots pass.
+All4case/all6video dimensions match parent to0.1px;33media/private11/other52files
+exact. Team clip/content/order intact; removed blocks absent. Anchors safely below
+header,390sticky insideviewport/hittable, mobileviewer original02/range51/Escape/
+opener pass. No broad matrix/device/Safari/negative/manualPlay replay on finalsource.
+
+Combined READY operations/implementation/section-spacing-20261130-v1/READY_FOR_QA.md
+and external fullbuild/freeze bind equalmedia plus final section spacing. Mock8066
+PID12030 retained;12oldpreviews/tabs/freezes preserved. Sourcewriter stops at freeze;
+root routes ONE independent canonical combinedQA then exact owner visual review.
+LocalCRMrequired/externalnotificationsdisabled;0submissions/no publication.

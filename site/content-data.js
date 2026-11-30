@@ -95,21 +95,71 @@ window.qsStudioContent = {
   "team": [
     {
       "id": "olena",
-      "status": "draft",
+      "status": "ready",
       "name": "Олена",
-      "role": "Тімлідер",
-      "portrait": null,
-      "specialties": [],
-      "bio": null
+      "role": "Тімлідер · Топмайстер",
+      "portrait": {
+        "src": "img/optimized/team-olena.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Олена — тімлідер · топмайстер, Quality Service Hair"
+      },
+      "specialties": [
+        "Нарощування волосся"
+      ],
+      "bio": "Допоможе обговорити бажану довжину та об’єм і визначитися з нарощуванням під ваш запит."
     },
     {
-      "id": "master",
-      "status": "draft",
-      "name": null,
+      "id": "ruslana",
+      "status": "ready",
+      "name": "Руслана",
       "role": "Майстер",
-      "portrait": null,
-      "specialties": [],
-      "bio": null
+      "portrait": {
+        "src": "img/optimized/team-ruslana.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Руслана — майстер, Quality Service Hair"
+      },
+      "specialties": [
+        "Нарощування волосся",
+        "Кератинове вирівнювання",
+        "Ботокс для волосся"
+      ],
+      "bio": "З нею можна обговорити бажану довжину та варіанти догляду за волоссям."
+    },
+    {
+      "id": "anhelina",
+      "status": "ready",
+      "name": "Ангеліна",
+      "role": "Майстер · Колорист",
+      "portrait": {
+        "src": "img/optimized/team-anhelina.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Ангеліна — майстер · колорист, Quality Service Hair"
+      },
+      "specialties": [
+        "Нарощування волосся",
+        "Фарбування волосся"
+      ],
+      "bio": "Допоможе узгодити відтінок і довжину для цілісного образу."
+    },
+    {
+      "id": "olia",
+      "status": "ready",
+      "name": "Оля",
+      "role": "Візажист · Майстер зачісок",
+      "portrait": {
+        "src": "img/optimized/team-olia.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Оля — візажист · майстер зачісок, Quality Service Hair"
+      },
+      "specialties": [
+        "Макіяж",
+        "Зачіски"
+      ],
+      "bio": "Обговорить з вами макіяж і зачіску, враховуючи ваш стиль та побажання."
     }
   ],
   "reviews": [],
