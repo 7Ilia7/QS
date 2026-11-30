@@ -321,3 +321,26 @@ New mock-only8061 PID94193 retained, old8060/8058 and all archives preserved.
 Writer stops at freeze; canonical focused QA then refreshed owner review pending.
 0submissions; external notifications disabled/localCRMrequired; no publication,
 push/PR/merge/deploy/provider/settings changes.
+
+# Portfolio photo/video spacing — 30 November 2026
+
+Owner screenshot requested thinner dark fields in case photo pairs, shorter
+caption bars and no video side matte. Portfolio-only CSS appended on isolated
+codex/qs-portfolio-media-spacing-20261130 from095b9dc. Frozen photo-manifest
+content bounds now hide only earlier solid padding via CSS; every supplied photo
+pixel remains. Thumbnail heights follow actual pair proportions;2px seam,
+caption44px desktop/41mobile. Fullscreen viewer remains exact.
+
+Videos use actual720x1280 /700x1280 proportions and max320px3/2/1grid,
+native controls/manualPlay retained. Real local Play advances then pauses.
+Author desktop visual,3456/900/400/320responsive geometry/no overflow and mobile
+work4/range51/Escape/openerfocus pass. Mobile device/Safari/dedicated screenshot
+not run.52otherproductfiles/private11/all33media/allowlist/HTML/JS exact.
+
+Fourteam/portrait padding intentionally unchanged for separate next assignment.
+Root combines that follow-up before independent canonical QA and owner review.
+Full exact build/freeze/READY:
+operations/implementation/portfolio-spacing-20261130-v1/READY_FOR_QA.md.
+Mock8062PID98359 retained; old8061/8060/8058 and all archives preserved.
+Writer stops after freeze;0submissions;localCRMrequired/externalnotifications
+disabled; no push/PR/merge/deploy/provider/settings changes.
