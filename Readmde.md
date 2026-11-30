@@ -344,3 +344,27 @@ operations/implementation/portfolio-spacing-20261130-v1/READY_FOR_QA.md.
 Mock8062PID98359 retained; old8061/8060/8058 and all archives preserved.
 Writer stops after freeze;0submissions;localCRMrequired/externalnotifications
 disabled; no push/PR/merge/deploy/provider/settings changes.
+
+# Flush team portrait framing; final combined candidate — 30 November 2026
+
+Owner requested removal of small technical fields around team photos. CSS-only
+team rules appended on isolated codex/qs-team-portrait-padding-20261130 from
+7a1a4f2; previous portfolio/video spacing retained exact. Hash-matched original
+640x800 portrait content bounds619/622/616/610 now fill their natural wrappers.
+Only added side padding hidden; no genuine photo pixels cropped, no stretching,
+AI/retouch/re-encoding. Names/roles/bios/order and underlying bytes unchanged.
+
+Mobile card max320px, full portrait409–417px at400CSSpx to avoid shallow-box
+letterboxing/hair crop. Real desktop/mobile screenshots, lazy4photo loading,
+900/400/320responsive nooverflow and edge geometry<0.1px pass. Final320CSSpx
+work1/range51/Escape/openerfocus/scrollunlock pass.52otherproductfiles/private11/
+all33media/allowlist/HTML/JS exact; trust/oldgallery remain absent.
+
+Final combined READY/freeze/fullbuild:
+operations/implementation/team-padding-20261130-v1/READY_FOR_QA.md.
+Includes portfolio/video parent evidence, final geometry/interactions and exact
+scope for ONE independent canonical QA then exact owner review. Failure fixture/
+device/Safari not rerun; independent negative/manualPlay checks requested.
+Mock8063PID350 retained, old8062 and all previous archives/previews preserved.
+Source writer stops at freeze;0submissions;localCRMrequired/externalnotifications
+disabled; no push/PR/merge/deploy/provider/settings changes.
