@@ -1,5 +1,29 @@
 # Session result — 23 October 2026
 
+## 30 November — LOCAL two-origin form transition
+
+New exact handoff f4b4063997a0ef2bad276b7d accepted/guarded under parent6146fa.
+Isolated branch from publishedmain102e466e2113ff3a60f75ddd9f50c6f997dc1a4d;
+no SEO/Ads branch adopted. Exact source object fetched read-only into ownedclone
+after local stores lacked it; no remote write or production access.
+Added optional QS_ADDITIONAL_ORIGIN, only the exact official two-HTTPS pair.
+Legacy QS_ORIGIN/http-local test contract preserved,POST missing/untrusted403,
+GET present-Origin strict/no-Origin compatible,shared UUID fingerprint/ledger and
+unknown/no-retry unchanged. No CORS,aliases,public UI,CSP,privacy or allowlist edit.
+Config-only future removal/restoration of old Origin documented without secrets.
+
+Author checks:79 source/release tests (including9two-origin groups),32 existing
+backend tests PASS; local asset audit42PASS,JSsyntax/diffPASS. Two browser scenarios
+desktop1440/mobile390 through actual modified handler and explicit mock adapter
+PASS; repeated once solely to frame final screenshots on result (4localmockcallbacks
+total). External browser/provider requests forwarded0,real submissions0.
+Owned previewPID54710,oldlocal55041/newlocal55042 retained forowner; demo banner,
+no credentials,temporary state,no PII logs,all private paths blocked by allowlist.
+Browser CSP blocks Google intentionally,not an externalmap acceptance claim.
+Source frozen/READY/fullbuild pinned in adjacent external freeze.json aftercommit.
+Independent QA/ownerapproval/CIremote/merge/deploy remain pending; localCRM-only
+policy verified disabled for this exact task. No SSH/server/real Telegram action.
+
 ## Local estimate increment — 4 November 2026
 
 Owner-scoped child evt-owner-259bf247eee6716383727b21, parent5017b318316de1351132cc22.

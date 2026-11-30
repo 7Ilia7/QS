@@ -1,5 +1,14 @@
 # QC local backend correction, 23 October 2026
 
+30 November LOCAL two-origin extension: QS_ORIGIN stays required/backward
+compatible. Optional QS_ADDITIONAL_ORIGIN permits only the distinct other member
+of {https://quality-service-hair.165-245-223-138.sslip.io,https://qshair.com.ua}.
+No www/wildcard/CORS/missing-Origin POST allowance. Unset extra for single-origin
+mode; empty/invalid config fails startup before state/credential access. No ledger,
+payload,receipt,failure or frontend change. Future activation/retirement/rollback
+and exact READY live in operations/implementation/qs-form-transition-two-origins-20261130-v1
+in source. This documentation is not proof of production configuration or approval.
+
 4 November local estimate extension: see
 operations/implementation/estimate-context-20261104-v1/READY_FOR_QA.md in source.
 Optional estimate is callback-only, schema version1; prices derived server-side.
