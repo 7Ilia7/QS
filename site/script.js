@@ -44,24 +44,6 @@ document.addEventListener('keydown', event => {
   controls[next].focus();
 });
 
-// Native modal provides Escape handling and focus restoration.
-const lightbox = document.getElementById('lightbox');
-const lightboxImage = document.getElementById('lightboxImg');
-document.getElementById('gallery')?.addEventListener('click', event => {
-  const link = event.target.closest('a');
-  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !lightbox?.showModal) return;
-  event.preventDefault();
-  lightboxImage.src = link.getAttribute('href');
-  lightboxImage.alt = link.querySelector('img').alt;
-  document.getElementById('lightbox-caption').textContent = link.querySelector('figcaption span').textContent;
-  lightbox.showModal();
-});
-lightbox?.querySelector('button').addEventListener('click', () => lightbox.close());
-lightbox?.addEventListener('click', event => {
-  const box = lightbox.getBoundingClientRect();
-  if (event.target === lightbox && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)) lightbox.close();
-});
-
 // Work-only estimate is a live draft; the backend derives its own monetary totals.
 const calc = document.getElementById('calcForm');
 const grams = document.getElementById('calc-grams');
@@ -148,52 +130,6 @@ document.querySelectorAll('.video-grid video').forEach((video,index) => {
   if (video.error || video.networkState === 3) failed();
 });
 
-// Native horizontal scrolling gives touch swipe and scroll-snap without blocking taps.
-const galleryTrack = document.getElementById('gallery');
-const galleryItems = [...galleryTrack.querySelectorAll('.work')];
-const galleryPrev = document.getElementById('gallery-prev');
-const galleryNext = document.getElementById('gallery-next');
-let galleryIndex = 0, galleryFrame = 0;
-function galleryStep() {
-  return galleryItems[0].getBoundingClientRect().width + (parseFloat(getComputedStyle(galleryTrack).gap) || 0);
-}
-function updateGallery() {
-  galleryFrame = 0;
-  const step = galleryStep();
-  const visible = Math.max(1,Math.round((galleryTrack.clientWidth + 1) / step));
-  galleryIndex = Math.min(galleryItems.length-1,Math.max(0,Math.round(galleryTrack.scrollLeft / step)));
-  galleryPrev.disabled = galleryTrack.scrollLeft < 2;
-  galleryNext.disabled = galleryTrack.scrollLeft >= galleryTrack.scrollWidth-galleryTrack.clientWidth-2;
-  const last = Math.min(galleryItems.length,galleryIndex+visible);
-  const label = 'Фото ' + (galleryIndex+1) + (last>galleryIndex+1?'–'+last:'') + ' з ' + galleryItems.length;
-  const position = document.getElementById('gallery-position');
-  if(position.textContent!==label)position.textContent=label;
-}
-function moveGallery(index,focusSlide=false) {
-  const max = galleryTrack.scrollWidth-galleryTrack.clientWidth;
-  const left = Math.min(max,Math.max(0,index*galleryStep()));
-  galleryTrack.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
-  if(focusSlide) galleryItems[Math.min(galleryItems.length-1,Math.max(0,index))].focus({preventScroll:true});
-}
-galleryPrev.addEventListener('click',() => moveGallery(galleryIndex-1));
-galleryNext.addEventListener('click',() => moveGallery(galleryIndex+1));
-galleryTrack.addEventListener('keydown',event => {
-  let next;
-  const focusedIndex = galleryItems.indexOf(event.target.closest('.work'));
-  const from = focusedIndex>=0?focusedIndex:galleryIndex;
-  if(event.key==='ArrowLeft')next=from-1;
-  else if(event.key==='ArrowRight')next=from+1;
-  else if(event.key==='Home')next=0;
-  else if(event.key==='End')next=galleryItems.length-1;
-  if(next===undefined)return;
-  event.preventDefault();
-  moveGallery(next,event.target.matches('.work'));
-});
-function scheduleGallery() { if(!galleryFrame)galleryFrame=requestAnimationFrame(updateGallery); }
-galleryTrack.addEventListener('scroll',scheduleGallery,{passive:true});
-window.addEventListener('resize',scheduleGallery);
-updateGallery();
-
 // Booking opens the existing callback without sending a request.
 function openCallback(attach = false, phoneFocus = false) {
   const form = document.getElementById('callback-form');
@@ -224,7 +160,7 @@ function scheduleBooking() {
       const rect=document.getElementById(id)?.getBoundingClientRect();
       return rect && rect.top < innerHeight && rect.bottom > 0;
     }) || (() => {const r=document.querySelector('footer').getBoundingClientRect();return r.top < innerHeight;})();
-    bookingBar.hidden = innerWidth > 760 || keyboard || overlaps || document.body.classList.contains('menu-open') || Boolean(lightbox?.open);
+    bookingBar.hidden = innerWidth > 760 || keyboard || overlaps || document.body.classList.contains('menu-open');
   });
 }
 ['scroll','resize','focusin','focusout'].forEach(type => window.addEventListener(type,scheduleBooking,{passive:true}));
@@ -385,8 +321,3 @@ try {
 } catch {
   document.getElementById('content-load-status').textContent='Нові матеріали поки недоступні. Поточні роботи, прайс та контакти залишаються доступними.';
 }
-document.querySelectorAll('[data-studio-lightbox]').forEach(link=>link.addEventListener('click',event=>{
-  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!lightbox?.showModal)return;
-  event.preventDefault();lightboxImage.src=link.getAttribute('href');lightboxImage.alt=link.querySelector('img').alt;
-  document.getElementById('lightbox-caption').textContent=link.dataset.caption||'';lightbox.showModal();
-}));

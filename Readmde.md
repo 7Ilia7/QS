@@ -271,3 +271,30 @@ operations/implementation/real-team-20261129-v1/READY_FOR_QA.md.
 Mock-only8058 PID38465 retained; disposable404fixture8059 stopped. Oldpreviews
 and archives preserved. Writer stops at freeze; independent canonicalLOCALQA
 then fresh exact owner visual approval pending. No push/merge/deploy.
+
+# Remove obsolete secondary gallery from team candidate — 30 November 2026
+
+Owner requested removal of the OLD three-photo carousel and adjacent capsule
+close-up below the NEW four before/after cards. Deleted their HTML rather than
+commenting it; removed dedicated gallery/lightbox handlers and secondary-row
+layout rules. Unconditional galleryTrack access removed with the obsolete code
+so later case/team initialization remains functional. Git retains restoration.
+
+Isolated descendant of owner-liked d37c5eb on
+codex/qs-team-without-secondary-gallery-20261130, same pending team feature.
+New four comparisons/fullscreen and all four real team profiles preserved.
+Other50 product files/private11/33media bytes and allowlist exact; no assets
+deleted or re-encoded, calculator/prices/backend/forms/hours unchanged.
+
+Author desktop confirms no old row/controls/empty area and normal38px gap to
+retained videos. Case1/range50→51/Escape/focus pass. Mobile400CSSpx confirms
+one column/no overflow/no old nodes, case4 opens4/4 and returns focus on close.
+Four portraits/copy preserved, no JS errors captured. Mobile screenshot painting
+unverified because viewport capture blank; independent visual check remains.
+
+New mock-only preview8060 PID85639 retained; old d37 freeze/8058 preserved.
+Full exact archive/freeze/READY:
+operations/implementation/remove-secondary-gallery-20261130-v1/READY_FOR_QA.md.
+Writer stops at freeze; canonical focused QA then refreshed owner review pending.
+0submissions; local CRM required/external notifications disabled. No push/PR,
+merge/deploy/server/settings changes.
