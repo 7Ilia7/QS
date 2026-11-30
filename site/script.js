@@ -309,10 +309,10 @@ function renderTeam(entries) {
   });
 }
 function renderFAQ(entries) {
-  const valid=Array.isArray(entries)?entries.filter(item=>item&&text(item.question,180)).slice(0,12):[];
+  const valid=Array.isArray(entries)?entries.filter(item=>item&&text(item.question,180)&&['ready','existing-facts'].includes(item.status)&&text(item.answer,1600)).slice(0,12):[];
   if(!valid.length)return;
   const list=document.getElementById('content-faq');list.replaceChildren();
-  valid.forEach(item=>{const d=node('details');d.append(node('summary','',text(item.question,180)));const approved=['ready','existing-facts'].includes(item.status)&&text(item.answer,1600);if(!approved)d.append(draftBadge('Відповідь готується'));d.append(node('p','',approved?text(item.answer,1600):'Відповідь студії додамо після погодження. Конкретні деталі можна уточнити під час консультації.'));list.append(d);});
+  valid.forEach(item=>{const d=node('details');d.append(node('summary','',text(item.question,180)));d.append(node('p','',text(item.answer,1600)));list.append(d);});
 }
 renderCases([]);renderTeam([]);
 try {

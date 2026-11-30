@@ -33,7 +33,7 @@ def outputs(root=ROOT):
     title='Нарощування волосся у Києві — Quality Service Hair'
     desc='Мікрокапсульне нарощування волосся у Києві: натуральні пасма, підбір довжини й об’єму. Роботи, ціни та безкоштовна консультація в Quality Service Hair.'
     robots='index, follow' if c['indexing_enabled'] else 'noindex, nofollow, noarchive'
-    business={'@context':'https://schema.org','@type':'HairSalon','@id':base+'/#studio','name':'Quality Service Hair','url':base+'/','image':base+'/img/optimized/hero-1120.webp','telephone':'+380985601157','address':{'@type':'PostalAddress','addressLocality':'Київ','addressCountry':'UA'},'sameAs':['https://www.instagram.com/qualityservice.hair'],'priceRange':'₴₴','openingHoursSpecification':{'@type':'OpeningHoursSpecification','dayOfWeek':['https://schema.org/'+d for d in ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']],'opens':'10:00','closes':'20:00'}}
+    business={'@context':'https://schema.org','@type':'HairSalon','@id':base+'/#studio','name':'Quality Service Hair','url':base+'/','image':base+'/img/optimized/hero-1120.webp','telephone':'+380985601157','address':{'@type':'PostalAddress','addressLocality':'Київ','streetAddress':'вул. Набережно-Рибальська, 27','addressCountry':'UA'},'sameAs':['https://www.instagram.com/qualityservice.hair'],'priceRange':'₴₴','openingHoursSpecification':{'@type':'OpeningHoursSpecification','dayOfWeek':['https://schema.org/'+d for d in ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']],'opens':'10:00','closes':'20:00'}}
     out={}
     for name in ['index.html','privacy.html']:
         path='' if name=='index.html' else name

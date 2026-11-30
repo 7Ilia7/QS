@@ -1,5 +1,36 @@
 # Local visual option B — 2 November 2026
 
+## Prelaunch booking, address, FAQ and four-hands — 30 November 2026 LOCAL
+
+Isolated codex/qs-prelaunch-content-20261130-v1 from fetched exact current main
+f1c6f00d43cd976ea19ee08b35a31011bd89298f. Header/hero booking anchors now point
+to callback-form with existing data-open-callback handler/focus/fallback. Generic
+booking does not auto-attach calculation; dedicated calculate action still does,
+and already selected calculation intent is retained. Forms controller unchanged.
+Confirmed Київ, вул. Набережно-Рибальська,27 in contact/map-route text and generated
+HairSalon PostalAddress. Labelled direct Instagram route-video highlight added
+near map; map point/embed unchanged and not opened by author checks.
+
+Owner-approved general duration/care FAQ answers replace public drafts in both
+content-data and static fallback. Renderer excludes incomplete/unapproved answers
+instead of draft badges. Correction remains individual; no time guarantees or
+claims added. Four-hands text is one12 000грн work rate, hair separate; Master/
+Olena table/rates and removal1300 unchanged. No styling/media/backend change.
+
+Safe full owner copy http://127.0.0.1:8072/__owner PID26205 retained, exact files
+under /release/ and one explicit runtime config derivative under /owner/.
+390mobile actual header/hero focus, invalid dry form0POST, Olena150g+removal10100
+attachment,5FAQ/address/schema/links/flatprice pass;1440nooverflow/4team4cases.
+Complete49HTTP local/noexternal/0POST; map/Google remain unloaded. One optional
+cold mobile local sample390x844/cacheoff/150ms/1.6Mbps/CPU4x: FCP1232ms/load1303ms,
+not device/production/CWV evidence. Lab overrides reset and own temp tab closed.
+All previous previews/tabs/checkouts preserved; new owner tab reset to fresh form.
+3metadata/81release-fixture tests+10coreform/8adapter and source/syntax pass.
+READY, exact freeze and evidence: operations/implementation/prelaunch-content-20261130-v1.
+Independent exact QA/new local owner review pending. No push/merge/deploy/Ads/
+indexing/DNS/account/provider/real-lead/message action. LocalCRM only, notifications
+disabled; source writer stops after freeze.
+
 ## Global page-view suppression — 30 November 2026 LOCAL preview
 
 New isolated codex/qs-pageview-fix-local-preview-20261130-v1 from fetched exact
