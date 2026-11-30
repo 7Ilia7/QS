@@ -1,5 +1,31 @@
 # Local visual option B — 2 November 2026
 
+## CI metadata fixture correction — 30 November 2026 LOCAL
+
+Owner approved exact8069/8b1afd60 payload77b8964a; PR13 CI failed twice.
+Both existing specialist logs and local Python3.12.5 reproduce79tests with
+39ERROR+1FAIL: artificial source fixtures omit settings/generated metadata;
+temporary CLI repo also omits site_metadata.py. Isolated descendant branch
+codex/qs-ci-metadata-fixtures-20261130-v1 fixes tests only, with docs. Shared
+minimal source fixture uses real generator/validated draft settings, complete
+allowlist and tracked outputs. CLI copies its actual import dependency. Mock
+host/readback serve exact per-path bytes/MIME for the expanded fixture payload.
+No validation/security logic, workflow or approved visitor bytes changed.
+
+All79old tests retained/pass plus2negative regressions for missing/drift metadata
+and hidden non-HEAD settings; source-symlink/credential/HEAD guards still checked,
+CLI stderr explicitly binds refusal to intended guard. Full exact-HEAD workflow
+commands, backend and automation author suites plus build/hash comparison are
+recorded in operations/implementation/ci-metadata-fixtures-20261130-v1/READY_FOR_QA.md
+and external freeze/evidence. All57approved payload members, settings, allowlist,
+generated outputs, runtime automation and workflow byte-equal8b1. New release
+manifest/source identity changes archive SHA; payload digest stays77b8964a.
+Original8069/PID72052 and other previews/failing CI evidence preserved; no new
+preview or product QA assertion needed for unchanged bytes. Independent fixture
+QA pending, existing deploy specialist owns any PR/remote action. No push/public
+site/Google/Telegram/realforms/accounts/server/settings/messages. LocalCRM only,
+service notifications disabled; source writer stops at freeze.
+
 ## Privacy dialog Night Luxury — 30 November 2026, v3 LOCAL
 
 Owner requested ONLY a new privacy window; other6ca81ed visuals approved unchanged.
