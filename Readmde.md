@@ -390,3 +390,22 @@ device/Safari not rerun; independent negative/manualPlay checks requested.
 Mock8063PID350 retained, old8062 and all previous archives/previews preserved.
 Source writer stops at freeze;0submissions;localCRMrequired/externalnotifications
 disabled; no push/PR/merge/deploy/provider/settings changes.
+
+# Equal case cards and full-width video grid — 30 November 2026
+
+Owner rejected variable case heights. Isolated descendant of5f88 adds portfolio/
+video CSS only: equal4:3paired thumbnails/common footer and full-width equal9:16
+video cards,3/2/1columns. Modest centered thumbnail cropping; full originals remain
+in fullscreen. All33media bytes/private11/other52productfiles preserved.
+
+Author actual1440/900/390/320 equal geometry/no overflow/caption fit; native
+desktop/mobile screenshots inspected.390work4full originals/range51/Escape/
+openerfocus and manual nativevideo time advance/pause pass. Team clipping and
+removed trust/oldgallery retained. No full historical/404/device/Safari replay.
+
+READY operations/implementation/equal-media-20261130-v1/READY_FOR_QA.md;
+external exact freeze/full archive/public allowlist/payload retained. Mock8065
+PID10682 remains; eleven old previews/tabs/archives preserved. Source writer stops
+at freeze. Global section/team vertical spacing belongs separate next task;
+root combines successor before canonical independent QA and owner visual review.
+0submissions/localCRMrequired/externalnotificationsdisabled; no publication.

@@ -287,3 +287,17 @@ body.case-view-open{overflow:hidden}
 .team-profiles .team-portrait:has(img[src="img/optimized/team-olia.webp"]){--portrait-width:610;--portrait-offset:15}
 .team-profiles .team-portrait img{top:0;right:auto;bottom:auto;left:calc(-100% * var(--portrait-offset,0) / var(--portrait-width,640));width:calc(100% * 640 / var(--portrait-width,640));max-width:none;height:100%;object-fit:contain}
 @media(max-width:760px){.team-profiles .team-profile{max-width:320px}}
+
+/* Equal preview cards: balanced 2:3 photo windows; full originals stay in the viewer. */
+#case-list{align-items:stretch}
+#case-list .case-thumb{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);aspect-ratio:4/3;align-items:stretch}
+#case-list .case-thumb-half{height:100%;aspect-ratio:auto}
+#case-list .case-thumb-half img{object-fit:cover;object-position:50% 50%}
+#case-list .case-card-caption{height:44px;min-height:44px}
+#extensions .video-grid{grid-template-columns:repeat(3,minmax(0,1fr));justify-content:stretch}
+#extensions .video-grid figure{display:grid;grid-template-rows:auto auto;align-content:start;width:100%;min-width:0}
+#extensions .video-grid video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:50% 50%}
+#extensions .video-grid figcaption{height:calc(3.2em + 8px);padding-top:8px;line-height:1.6}
+@media(max-width:1000px){#extensions .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#case-list .case-card-caption{height:41px;min-height:41px}}
+@media(max-width:600px){#extensions .video-grid{grid-template-columns:minmax(0,1fr)}}
