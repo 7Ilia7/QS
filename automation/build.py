@@ -8,12 +8,13 @@ import stat
 import subprocess
 import tarfile
 from release_lib import canonical, digest, require, safe_path, validate_manifest, verify_archive, TOKEN, SHA
+from site_metadata import check as check_site_metadata
 
 
 def verify_git_sources(root, source_sha, source_bytes):
     top = Path(subprocess.check_output(['git', 'rev-parse', '--show-toplevel'], cwd=root, text=True).strip()).resolve()
     require(top == root, 'source_repository_root')
-    tree = subprocess.check_output(['git', 'ls-tree', '-rz', '--full-tree', source_sha, '--', 'site', 'app', 'release/allowlist.json'], cwd=root)
+    tree = subprocess.check_output(['git', 'ls-tree', '-rz', '--full-tree', source_sha, '--', 'site', 'app', 'release/allowlist.json', 'release/site-settings.json'], cwd=root)
     tracked = {}
     for entry in tree.split(b'\0'):
         if not entry:
@@ -38,10 +39,11 @@ def build(root, source_sha, output, *, git_provenance=False):
         require(stat.S_ISDIR(mode), 'source_root_directory')
         require(base.resolve(strict=True) == root / folder, 'source_root_escape')
     allow_bytes = (root / 'release/allowlist.json').read_bytes()
+    check_site_metadata(root)
     allow = json.loads(allow_bytes)
     require(set(allow) == {'schema', 'public', 'private'} and allow['schema'] == 'website.source-allowlist.v1', 'allowlist_schema')
     rows, data_by_name = [], {}
-    source_bytes = {'release/allowlist.json': allow_bytes}
+    source_bytes = {'release/allowlist.json': allow_bytes, 'release/site-settings.json': (root / 'release/site-settings.json').read_bytes()}
     for component, folder in [('public', 'site'), ('private', 'app')]:
         names = allow[component]
         require(isinstance(names, list) and len(names) == len(set(names)) and names == sorted(names), 'allowlist_order')

@@ -1,5 +1,57 @@
 # Local visual option B — 2 November 2026
 
+## Permanent domain / GA4 owner candidate — 30 November 2026, v2
+
+Latest LOCAL candidate: codex/qs-permanent-domain-ga4-preview-20261130-v2,
+isolated from actual published main59dad0497d4a0add6e5880ed48654e6cb6bbbaed.
+Reused reviewed1a2e7564 SEO/consent work while retaining latest dd0afe75 backend:
+all11private files,33media, styles/content/formsCSS equal main59 bytes.
+Permanent canonical/OG/structured URLs now https://qshair.com.ua; configured
+G-5CKN1NH49Q direct gtag only, Enhanced Measurement off per coordinator.
+Indexing separately remains OFF (noindex/Disallow/empty sitemap); configured
+measurement still requires visitor analytics consent. Ads import not approved.
+No live activation, real Google/provider request, push, merge or deployment.
+
+Owner preview http://127.0.0.1:8068/__owner uses one explicit loopback-only
+runtime config derivative and inert event sink, disposable mock backend/state.
+The wrapper warns that forms/events are demonstrations: synthetic inputs only.
+/release/ serves all exact production candidate files separately. Preview PID69677
+retained with fresh mock state after author tests; all earlier previews preserved.
+Author UI390/1440: consent grant/refusal/revoke, one synthetic acknowledged lead,
+reload dedup; network capture Google0/provider0/one LOCAL mock POST. Backend
+two-origin9tests, metadata3, core/forms10groups and adapter7groups pass locally.
+Cases/videos remain equal; portrait clipping intact. These are author checks,
+not independent QA or exact owner approval. New packet and external freeze:
+operations/implementation/domain-ga4-preview-20261130-v2/READY_FOR_QA.md.
+
+Attribution remains UNVERIFIED: existing URL/referrer sanitation and separate
+ad consent/import restrictions need an explicit Ads decision plus real receipt
+testing. Do not claim Ads conversions ready. Two current HTTPS HEADs show no
+CSP; adjacent conditional operator proposal is not applied or live-validated.
+Root routes exact frozen build to canonical independent QA, then owner review.
+Supported terminal/local CRM only, external notifications disabled. The older
+foundation section below describes its historical unset-ID/draft version.
+
+## Local SEO/consent/measurement foundation — 30 November 2026
+
+Isolated741descendant codex/qs-seo-measurement-foundation-20261130. One reviewed
+site-settings config generates accurate UA metadata/OG/HairSalon/robots/sitemap;
+draft temporarycanonical/noindex/Disallow preserved. Candidate domain unverified,
+launchorigin/GA4ID unset and measurement disabled. One consent-gated Google tag
+path; no PII/quote revenue, engagement separate from server-delivered callback.
+Session fingerprint dedup; no backend-wide delivery/counting claim. UA consent/
+revocation/privacy text and separate explicit Maps loading; no automatic Google.
+
+Real mobile baseline6initialMP4requests→0 via near-block metadata preparation;
+native manualPlay/pause retained, media/styles/content/private bytes unchanged.
+Author390/1440 UI and actual core/adapter/forms mocked status tests cover invalid
+config/no-consent/revoke/storage/unknown/delivered/dedup. No realPOST/Googlehits.
+Full READY/README: operations/implementation/seo-measurement-20261130-v1.
+Mock8067 retained;13oldpreviews/freezes/tabs preserved. Exact freeze/build/allowlist
+then root independentQA/ownerreview. Domain/DNS/accounts/IDs/Adsimport/SearchConsole/
+servingpolicy/activation remain coordinator follow-up. No publication authority.
+LocalCRMrequired/externalnotificationsdisabled; sourcewriter stops at freeze.
+
 Night Luxury — immersive dark authentic photo, studio inset and image-led bento service cards with native grouped price details.
 
 Separate branch codex/qs-visual-b-noir from fresh main bd5044c. Preview:

@@ -72,6 +72,9 @@ document.querySelectorAll('.customer-form').forEach(form => {
     if (!isSubmit && code === 200 && data?.request_id === requestId && data.type === null && data.status === 'not_found' && data.retry_safe === false) return uncertain();
     if (!data || data.request_id !== requestId || data.type !== type) return uncertain();
     if (code === 200 && data.status === 'delivered' && typeof data.receipt_id === 'string' && data.receipt_id.length > 0) {
+      // Only this correlated server-delivered branch is eligible. The adapter
+      // strips identifiers, deduplicates locally and still requires consent.
+      window.qsMeasurement?.confirmedDelivery({requestId,receiptId:data.receipt_id,type,status:data.status,httpStatus:code});
       lock(true); check.hidden = true; fresh.hidden = false;
       announce(type === 'callback' ? 'Заявку на дзвінок доставлено студії. Очікуйте зворотного зв’язку; дату запису ще не підтверджено.' : 'Приватний відгук доставлено студії. Він не публікується автоматично.');
     } else if (((isSubmit && code === 502) || (!isSubmit && code === 200)) && data.retry_safe === true && data.status === 'failed') {
