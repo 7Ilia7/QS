@@ -23,6 +23,22 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 MAX_BODY = 8192
 TTL = 86400
 TARGET = '-4907639564'
+TRANSITION_ORIGINS = frozenset({
+    'https://quality-service-hair.165-245-223-138.sslip.io',
+    'https://qshair.com.ua',
+})
+
+
+def configured_origins(origin, additional_origin=None):
+    """Preserve the single-origin contract; narrowly opt into the QS transition."""
+    parsed = urllib.parse.urlsplit(origin)
+    if parsed.scheme not in ('http', 'https') or not parsed.netloc or origin != parsed.scheme + '://' + parsed.netloc:
+        raise ValueError('exact origin required')
+    if additional_origin is None:
+        return frozenset({origin})
+    if origin not in TRANSITION_ORIGINS or additional_origin not in TRANSITION_ORIGINS or origin == additional_origin:
+        raise ValueError('two distinct official HTTPS origins required')
+    return frozenset({origin, additional_origin})
 
 
 def normalize_estimate(value):
@@ -207,10 +223,8 @@ class Telegram:
 
 
 class App:
-    def __init__(self, store, send, origin, trusted_proxy=False, per_ip=5, total=60, deadline=8):
-        parsed = urllib.parse.urlsplit(origin)
-        if parsed.scheme not in ('http', 'https') or not parsed.netloc or origin != parsed.scheme + '://' + parsed.netloc:
-            raise ValueError('exact origin required')
+    def __init__(self, store, send, origin, trusted_proxy=False, per_ip=5, total=60, deadline=8, *, additional_origin=None):
+        self.allowed_origins = configured_origins(origin, additional_origin)
         self.store, self.send, self.origin = store, send, origin
         self.trusted_proxy, self.per_ip, self.total = trusted_proxy, per_ip, total
         self.buckets = {}
@@ -226,7 +240,8 @@ class App:
         url = urllib.parse.urlsplit(path)
         if method == 'GET' and path == '/health':
             return 200, {'status': 'ok', 'service': 'qs-forms', 'version': 1}
-        if headers.get('origin') not in (None, self.origin) or (method == 'POST' and headers.get('origin') != self.origin):
+        request_origin = headers.get('origin')
+        if (request_origin is not None and request_origin not in self.allowed_origins) or (method == 'POST' and request_origin not in self.allowed_origins):
             return fail(403, 'origin')
         if method == 'GET' and path == '/api/forms/capabilities':
             return 200, {'estimate': {'version': 1}}
@@ -482,6 +497,11 @@ def main():
     parser.add_argument('--port', type=int, default=8787)
     parser.add_argument('--initialize-state', action='store_true', help='operator-only fresh ledger initialization; never reset existing state')
     args = parser.parse_args()
+    # Reject invalid transition configuration before opening/writing the ledger.
+    if not args.initialize_state:
+        origin = os.environ['QS_ORIGIN']
+        additional_origin = os.environ.get('QS_ADDITIONAL_ORIGIN')
+        configured_origins(origin, additional_origin)
     # No dotenv loading/secret discovery. Deployment injects an approved environment.
     pairs = json.loads(os.environ.get('QS_SYNTHETIC_PAIRS', '{}'))
     if args.initialize_state and (Path(os.environ['QS_STATE_DIR'])/'outcomes.json').exists():
@@ -491,7 +511,7 @@ def main():
         store.close()
         return
     app = App(store, Telegram(os.environ['QS_TELEGRAM_TOKEN'], os.environ['QS_TELEGRAM_CHAT_ID'], pairs),
-              os.environ['QS_ORIGIN'], trusted_proxy=os.environ.get('QS_TRUST_LOOPBACK_PROXY') == '1')
+              origin, trusted_proxy=os.environ.get('QS_TRUST_LOOPBACK_PROXY') == '1', additional_origin=additional_origin)
     server = Server(('127.0.0.1', args.port), app)
     try:
         server.serve_forever()
