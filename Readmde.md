@@ -1,5 +1,27 @@
 # Local visual option B — 2 November 2026
 
+## Global page-view suppression — 30 November 2026 LOCAL preview
+
+New isolated codex/qs-pageview-fix-local-preview-20261130-v1 from fetched exact
+origin/main3f3cb7f021d06aa7af9b8f9bb150115b9fc38775. Only site/measurement.js
+payload changes: global gtag set send_page_view false before js/config, inside
+existing consent-gated loader. Exact diagnostic candidate bytes c46e30f6e530d09ca8295f3e25a14ff5a3d34db3aeb0471c9a4a688e2834ca8b.
+Config false and one cleaned manual page_view remain, core/forms/backend/SEO/
+all content/media/settings unchanged. Ordering regression fails before/pass after;
+global false once before js/config/script insertion and one manual view verified.
+
+Safe retained preview http://127.0.0.1:8070/__owner PID2059 uses inherited
+loopback-only mock transport and local event journal. Default no events, consent
+produces one local view; persisted-consent reload one per new document. Browser
+56HTTP all local, zero POST/Google; no Google library loaded, no form submitted.
+Only /owner/site-config.js is a preview derivative; /release/ exact build bytes.
+All old ports/tabs/branches preserved. Full source/candidate/archive identities,
+focused checks and READY: operations/qa/pageview-fix-local-preview-20261130-v1.
+Independent QA/new owner approval pending, release NOT requested. Prior cached
+Google diagnostic is historical evidence only; no new Google request or Ads
+handling/account change, no general guarantee for future provider behavior.
+Local CRM required, service notifications disabled; writer stops at freeze.
+
 ## CI metadata fixture correction — 30 November 2026 LOCAL
 
 Owner approved exact8069/8b1afd60 payload77b8964a; PR13 CI failed twice.

@@ -28,7 +28,7 @@
     window.gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     window.gtag('set','ads_data_redaction',true);window.gtag('set','url_passthrough',false);
     window.gtag('consent','update',{analytics_storage:'granted',ad_storage:consent.ads?'granted':'denied',ad_user_data:consent.ads?'granted':'denied',ad_personalization:'denied'});
-    window.gtag('js',new Date());
+    window.gtag('set','send_page_view',false);window.gtag('js',new Date());
     window.gtag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:safePage,page_referrer:'',ignore_referrer:true});
     if(localPreview){previewEvent('tag_mock',{measurement_id:id});return;}
     tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+id;tag.referrerPolicy='no-referrer';document.head.append(tag);
