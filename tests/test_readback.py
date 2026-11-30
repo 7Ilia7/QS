@@ -276,7 +276,9 @@ class VerificationCLI(unittest.TestCase):
         result, report, calls, gets = self.cli('success', 'once')
         self.assertEqual(result.returncode,0,result.stderr)
         self.assertEqual(report['status'],'PASS_verification_only')
-        self.assertEqual(len(calls),2); self.assertEqual(len(gets),2)
+        expected = [r['path'] for r in self.m.current()['files'] if r['component'] == 'public']
+        self.assertEqual(len(calls),2); self.assertEqual(len(gets),len(expected)+1)
+        self.assertEqual([v['url'].rsplit('/',1)[-1] for v in gets], [expected[0], *expected])
         self.assertTrue(all(v['input']=='{"action":"status"}\n' for v in calls))
         self.assertTrue(all(not Path(v['key']).exists() for v in calls))
 
@@ -291,6 +293,7 @@ class VerificationCLI(unittest.TestCase):
     def cli(self, name, dns_mode):
         root=self.f.root/name; root.mkdir(); bin=root/'bin'; bin.mkdir()
         (root/'status.json').write_text(json.dumps(wire_status(self.m)))
+        (root/'public.json').write_text(json.dumps({p.name: {'body': p.read_text(), 'mime': {'.html':'text/html','.js':'text/javascript','.xml':'application/xml','.txt':'text/plain'}[p.suffix]} for p in self.m.pointer(fixtures.PUBLIC).iterdir() if p.is_file()}))
         ssh=bin/'ssh'
         ssh.write_text('#!'+sys.executable+'\n'+'''import json,os,sys
 from pathlib import Path
@@ -305,15 +308,16 @@ from pathlib import Path
 p=Path(os.environ['OWNED_CLI'])
 class Response(io.BytesIO):
  status=200
- class Headers:
-  def get_content_type(self):return 'text/html'
- headers=Headers()
+ def __init__(self,body,mime):
+  super().__init__(body)
+  self.headers=type('Headers',(),{'get_content_type':lambda self:mime})()
 class Opener:
  def open(self,url,timeout):
   count=len((p/'get.jsonl').read_text().splitlines())+1 if (p/'get.jsonl').exists() else 1
   with (p/'get.jsonl').open('a') as f:f.write(json.dumps(dict(url=url,timeout=timeout))+'\\n')
   if os.environ['OWNED_DNS']=='always' or (os.environ['OWNED_DNS']=='once' and count==1):raise urllib.error.URLError(socket.gaierror(socket.EAI_AGAIN,'owned'))
-  return Response(b'next')
+  row=json.loads((p/'public.json').read_text())[url.rsplit('/',1)[-1]]
+  return Response(row['body'].encode(),row['mime'])
 urllib.request.build_opener=lambda *args:Opener()
 time.sleep=lambda seconds:None
 ''')

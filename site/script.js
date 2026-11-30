@@ -91,6 +91,14 @@ updateEstimate();
 
 // Start metadata requests on page load; playback remains a native user action.
 document.querySelectorAll('.video-grid video').forEach((video,index) => {
+  // Reserve the same CSS frame, but prepare offscreen media only near its row.
+  if ('IntersectionObserver' in window) {
+    const prepare = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      video.preload = 'metadata'; video.load(); prepare.disconnect();
+    }, {rootMargin:'600px 0px'});
+    prepare.observe(video);
+  } else { video.preload = 'metadata'; video.load(); }
   const source = video.querySelector('source');
   const retry = document.createElement('button');
   retry.className = 'video-retry text-link';

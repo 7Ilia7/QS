@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from release_fixture import fixture
 
 OBSERVATIONS = []
 AUTOMATION = Path(__file__).resolve().parents[1] / 'automation'
@@ -20,10 +21,8 @@ class BuildCLI(unittest.TestCase):
         self.repo = self.root / 'repo'
         for name in ['site', 'app/backend', 'release', 'automation']:
             (self.repo / name).mkdir(parents=True, exist_ok=True)
-        (self.repo / 'site/index.html').write_text('owned fixture public one')
-        (self.repo / 'app/backend/server.py').write_text('# owned fixture private one\n')
-        (self.repo / 'release/allowlist.json').write_text(json.dumps({'schema': 'website.source-allowlist.v1', 'public': ['index.html'], 'private': ['backend/server.py']}))
-        for name in ['build.py', 'release_lib.py']:
+        fixture(self.repo, 'owned fixture public one', '# owned fixture private one\n')
+        for name in ['build.py', 'release_lib.py', 'site_metadata.py']:
             shutil.copyfile(AUTOMATION / name, self.repo / 'automation' / name)
         self.git('init', '--quiet')
 
@@ -51,6 +50,7 @@ class BuildCLI(unittest.TestCase):
         for number in [1, 2]:
             self.assertEqual(self.git('status', '--porcelain', '--untracked-files=no'), '')
             result, output = self.run_build(sha, number)
+            self.assertIn('source_root_symlink', result.stderr)
             record['attempts'].append({'exit': result.returncode, 'artifact_directory_created': output.exists(), 'HEAD': self.git('rev-parse', 'HEAD'), 'clean': self.git('status', '--porcelain', '--untracked-files=no') == '', 'payload_digest': json.loads((output / 'release.json').read_text())['payload_digest'] if (output / 'release.json').exists() else None})
             changed = outside / ('index.html' if component == 'site' else 'backend/server.py')
             changed.write_text('owned external untracked bytes changed')
@@ -83,12 +83,13 @@ class BuildCLI(unittest.TestCase):
     def test_nested_symlink_still_rejected_by_CLI(self):
         target = self.root / 'external-file'
         target.write_text('owned outside bytes')
-        f = self.repo / 'site/index.html'
+        f = self.repo / 'site/asset.txt'
         f.unlink()
         f.symlink_to(target)
         sha = self.commit()
         result, output = self.run_build(sha, 1)
         self.assertNotEqual(result.returncode, 0)
+        self.assertIn('source_symlink', result.stderr)
         self.assertFalse(output.exists())
 
     def test_untracked_declared_source_is_not_HEAD_provenance(self):
@@ -97,16 +98,31 @@ class BuildCLI(unittest.TestCase):
         result, output = self.run_build(sha, 1)
         OBSERVATIONS.append({'case': 'untracked_declared_source', 'HEAD': sha, 'exit': result.returncode, 'artifact_directory_created': output.exists()})
         self.assertNotEqual(result.returncode, 0)
+        self.assertIn('source_not_HEAD_allowlist', result.stderr)
         self.assertFalse(output.exists())
 
     def test_assume_unchanged_cannot_hide_non_HEAD_bytes(self):
         sha = self.commit()
-        self.git('update-index', '--assume-unchanged', 'site/index.html')
-        (self.repo / 'site/index.html').write_text('changed working bytes hidden from status')
+        self.git('update-index', '--assume-unchanged', 'site/asset.txt')
+        (self.repo / 'site/asset.txt').write_text('changed working bytes hidden from status')
         self.assertEqual(self.git('status', '--porcelain', '--untracked-files=no'), '')
         result, output = self.run_build(sha, 1)
         OBSERVATIONS.append({'case': 'assume_unchanged_source', 'HEAD': sha, 'exit': result.returncode, 'artifact_directory_created': output.exists()})
         self.assertNotEqual(result.returncode, 0)
+        self.assertIn('source_bytes_not_HEAD', result.stderr)
+        self.assertFalse(output.exists())
+
+    def test_assume_unchanged_settings_cannot_hide_non_HEAD_configuration(self):
+        sha = self.commit()
+        path = self.repo / 'release/site-settings.json'
+        self.git('update-index', '--assume-unchanged', 'release/site-settings.json')
+        settings = json.loads(path.read_text())
+        settings['domain_ownership_verified'] = True  # Draft output stays byte-identical.
+        path.write_text(json.dumps(settings))
+        self.assertEqual(self.git('status', '--porcelain', '--untracked-files=no'), '')
+        result, output = self.run_build(sha, 1)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('source_bytes_not_HEAD', result.stderr)
         self.assertFalse(output.exists())
 
 

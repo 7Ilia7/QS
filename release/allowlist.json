@@ -1,6 +1,7 @@
 {
   "schema": "website.source-allowlist.v1",
   "public": [
+    "consent.css",
     "content-data.js",
     "forms.css",
     "forms.js",
@@ -32,9 +33,12 @@
     "img/optimized/waves-480.webp",
     "img/optimized/waves-960.webp",
     "index.html",
+    "measurement-core.js",
+    "measurement.js",
     "privacy.html",
     "robots.txt",
     "script.js",
+    "site-config.js",
     "sitemap.xml",
     "styles.css",
     "video/optimized/complex-color-transitions.mp4",

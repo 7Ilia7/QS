@@ -3,6 +3,7 @@ import io
 import json
 import os
 from pathlib import Path
+import shutil
 import sys
 import tarfile
 import tempfile
@@ -10,6 +11,7 @@ import unittest
 from unittest.mock import patch
 from types import SimpleNamespace
 import zipfile
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'automation'))
 from build import build
@@ -17,16 +19,24 @@ from receiver import Manager, PUBLIC, PRIVATE, CONTROL
 from release_lib import canonical, digest, verify_archive
 from select_ci import select_metadata, unpack
 from deploy import public_readback, deploy
+from release_fixture import fixture
 
 A, B, C = 'a' * 40, 'b' * 40, 'c' * 40
 
 
-def fixture(root, text='baseline', backend='pass\n'):
-    for folder in ['site', 'app/backend', 'release']:
-        (root / folder).mkdir(parents=True, exist_ok=True)
-    (root / 'site/index.html').write_text(text)
-    (root / 'app/backend/server.py').write_text(backend)
-    (root / 'release/allowlist.json').write_text(json.dumps({'schema': 'website.source-allowlist.v1', 'public': ['index.html'], 'private': ['backend/server.py']}))
+class FixtureOpener:
+    """Exact per-path bytes/MIME for every public member; never real HTTP."""
+    def __init__(self, source, bad=False):
+        self.bodies = {p.name: p.read_bytes() for p in (source / 'site').iterdir() if p.is_file()}
+        self.bad = bad
+
+    def open(self, url, timeout):
+        name = urlsplit(url).path.lstrip('/')
+        mime = {'.html': 'text/html', '.js': 'text/javascript', '.xml': 'application/xml', '.txt': 'text/plain'}[Path(name).suffix]
+        response = io.BytesIO(b'badbytes' if self.bad else self.bodies[name])
+        response.status = 200
+        response.headers = SimpleNamespace(get_content_type=lambda: mime)
+        return response
 
 
 class ReleaseTests(unittest.TestCase):
@@ -44,7 +54,7 @@ class ReleaseTests(unittest.TestCase):
         self.public, self.private = self.manager.baseline_paths()
         self.public.mkdir(parents=True)
         (self.private / 'backend').mkdir(parents=True)
-        (self.public / 'index.html').write_text('baseline')
+        shutil.copytree(self.source / 'site', self.public, dirs_exist_ok=True)
         (self.private / 'backend/server.py').write_text('pass\n')
         for base, target in [(PUBLIC, self.public), (PRIVATE, self.private)]:
             self.manager.p(base + '/current').symlink_to(os.path.relpath(target, self.manager.p(base)))
@@ -92,12 +102,12 @@ class ReleaseTests(unittest.TestCase):
             build(self.source, A, self.root / 'bad')
 
     def test_source_symlink_and_credential_never_packaged(self):
-        (self.source / 'site/index.html').unlink()
-        (self.source / 'site/index.html').symlink_to(self.state)
+        (self.source / 'site/asset.txt').unlink()
+        (self.source / 'site/asset.txt').symlink_to(self.state)
         with self.assertRaisesRegex(ValueError, 'source_symlink'):
             build(self.source, A, self.root / 'bad-link')
-        (self.source / 'site/index.html').unlink()
-        (self.source / 'site/index.html').write_text('123456789:' + 'x' * 35)
+        (self.source / 'site/asset.txt').unlink()
+        (self.source / 'site/asset.txt').write_text('123456789:' + 'x' * 35)
         with self.assertRaisesRegex(ValueError, 'credential_pattern'):
             build(self.source, A, self.root / 'bad-token')
 
@@ -130,7 +140,7 @@ class ReleaseTests(unittest.TestCase):
         finally:
             os.umask(old_umask)
         self.assertEqual(result['source_sha'], B)
-        self.assertEqual((self.manager.pointer(PUBLIC) / 'index.html').read_text(), 'next')
+        self.assertEqual((self.manager.pointer(PUBLIC) / 'index.html').read_bytes(), (self.source / 'site/index.html').read_bytes())
         self.assertFalse(any('systemctl' in c[0] for c in self.calls))
         self.assertEqual(before, self.protected_bytes())
         self.assertEqual(self.manager.pointer(PRIVATE).stat().st_mode & 0o777, 0o755)
@@ -238,18 +248,10 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(m['source_sha'], B)
 
     def test_public_readback_checks_body_and_MIME_not_just_200(self):
-        class Response(io.BytesIO):
-            status = 200
-            class Headers:
-                def get_content_type(self):return 'text/html'
-            headers = Headers()
-        class Opener:
-            def __init__(self, data):self.data = data
-            def open(self, url, timeout):return Response(self.data)
-        result = public_readback(self.baseline, opener=Opener(b'baseline'))
-        self.assertEqual(len(result), 1)
+        result = public_readback(self.baseline, opener=FixtureOpener(self.source))
+        self.assertEqual([r['path'] for r in result], [r['path'] for r in self.baseline['files'] if r['component'] == 'public'])
         with self.assertRaisesRegex(ValueError, 'HTTPS_hash'):
-            public_readback(self.baseline, opener=Opener(b'badbytes'))
+            public_readback(self.baseline, opener=FixtureOpener(self.source, bad=True))
 
     def test_lost_SSH_result_is_not_retried_and_private_temp_key_is_removed(self):
         archive = self.artifact();report = self.root / 'driver-report'
@@ -285,14 +287,7 @@ class ReleaseTests(unittest.TestCase):
             incoming = self.root / 'ssh-input.tar';incoming.write_bytes(payload)
             response = self.manager.operate(json.loads(header), incoming)
             return SimpleNamespace(returncode=0, stdout=canonical(response))
-        class Response(io.BytesIO):
-            status = 200
-            class Headers:
-                def get_content_type(self):return 'text/html'
-            headers = Headers()
-        class Opener:
-            def open(self, url, timeout):return Response(b'next')
-        readback = lambda manifest: public_readback(manifest, opener=Opener())
+        readback = lambda manifest: public_readback(manifest, opener=FixtureOpener(self.source))
         with patch.dict(os.environ, {'QS_DEPLOY_SSH_KEY': 'synthetic-local-key', 'QS_KNOWN_HOSTS': '165.245.223.138 ssh-ed25519 synthetic-public-key'}), patch('deploy.subprocess.run', side_effect=ssh) as run, patch('deploy.public_readback', side_effect=readback), patch('deploy.latest_main', return_value=B), patch('deploy.is_ancestor', return_value=True):
             result = deploy('promote', archive.parent, A, report)
         self.assertEqual(run.call_count, 2)
@@ -315,6 +310,19 @@ class ReleaseTests(unittest.TestCase):
         restarts = [c for c in self.calls if 'systemctl' in c[0]]
         self.assertEqual(len(restarts), 2)
         self.assertFalse((self.manager.pointer(PRIVATE) / 'backend/helper.py').exists())
+
+    def test_missing_settings_and_metadata_drift_still_reject_before_artifact(self):
+        for fault in ['missing-settings', 'metadata-drift']:
+            source = self.root / fault
+            fixture(source)
+            if fault == 'missing-settings':
+                (source / 'release/site-settings.json').unlink()
+            else:
+                (source / 'site/robots.txt').write_text('unreviewed drift')
+            out = self.root / (fault + '-artifact')
+            with self.subTest(fault=fault), self.assertRaises((FileNotFoundError, ValueError)):
+                build(source, B, out)
+            self.assertFalse(out.exists())
 
 
 if __name__ == '__main__':

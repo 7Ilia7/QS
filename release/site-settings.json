@@ -1,0 +1,13 @@
+{
+  "schema": 2,
+  "mode": "production",
+  "canonical_origin": "https://qshair.com.ua",
+  "domain_ownership_verified": true,
+  "indexing_enabled": false,
+  "measurement": {
+    "enabled": true,
+    "ga4_id": "G-5CKN1NH49Q",
+    "enhanced_measurement_disabled": true,
+    "ads_import_approved": false
+  }
+}

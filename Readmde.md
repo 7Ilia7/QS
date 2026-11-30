@@ -1,5 +1,111 @@
 # Local visual option B — 2 November 2026
 
+## CI metadata fixture correction — 30 November 2026 LOCAL
+
+Owner approved exact8069/8b1afd60 payload77b8964a; PR13 CI failed twice.
+Both existing specialist logs and local Python3.12.5 reproduce79tests with
+39ERROR+1FAIL: artificial source fixtures omit settings/generated metadata;
+temporary CLI repo also omits site_metadata.py. Isolated descendant branch
+codex/qs-ci-metadata-fixtures-20261130-v1 fixes tests only, with docs. Shared
+minimal source fixture uses real generator/validated draft settings, complete
+allowlist and tracked outputs. CLI copies its actual import dependency. Mock
+host/readback serve exact per-path bytes/MIME for the expanded fixture payload.
+No validation/security logic, workflow or approved visitor bytes changed.
+
+All79old tests retained/pass plus2negative regressions for missing/drift metadata
+and hidden non-HEAD settings; source-symlink/credential/HEAD guards still checked,
+CLI stderr explicitly binds refusal to intended guard. Full exact-HEAD workflow
+commands, backend and automation author suites plus build/hash comparison are
+recorded in operations/implementation/ci-metadata-fixtures-20261130-v1/READY_FOR_QA.md
+and external freeze/evidence. All57approved payload members, settings, allowlist,
+generated outputs, runtime automation and workflow byte-equal8b1. New release
+manifest/source identity changes archive SHA; payload digest stays77b8964a.
+Original8069/PID72052 and other previews/failing CI evidence preserved; no new
+preview or product QA assertion needed for unchanged bytes. Independent fixture
+QA pending, existing deploy specialist owns any PR/remote action. No push/public
+site/Google/Telegram/realforms/accounts/server/settings/messages. LocalCRM only,
+service notifications disabled; source writer stops at freeze.
+
+## Privacy dialog Night Luxury — 30 November 2026, v3 LOCAL
+
+Owner requested ONLY a new privacy window; other6ca81ed visuals approved unchanged.
+Isolated codex/qs-consent-night-luxury-20261130-v3 off6ca81eddd7ca5970082e6b5feca056a82fa4e19f.
+Only public consent.css and dialog markup/interaction in measurement.js changed.
+Olive-black/ivory/brass, editorial serif heading, one native accessible analytics
+switch, two48px side-by-side actions, labelled close icon, native details for
+privacy meaning. Dormant unapproved advertising switch hidden; underlying denied
+config unchanged. Explicit Tab boundary trap and body scroll lock/unlock preserve
+native modal/Escape/footer focus restoration. Consent core/event delivery unchanged.
+
+Dedicated safe mock http://127.0.0.1:8069/__owner PID72052 retained;8068 and every
+older preview/archive untouched. Only owner runtime config differs from exact
+production files under /release/. Google/provider/formsPOST0. Test-only consent
+key removed on owned8069 so owner sees fresh banner; no other origin cleared.
+Author390/1440/320short UI, shared privacy page, refusal/unchecked-save/opt-in/revoke,
+Tab/Escape/focus/scroll checks PASS;10core/form and7adapter groups PASS. Initial
+native iframe Tab escape corrected and retested; broad network capture was
+truncated, so separate complete focused capture all16HTTP local is supplied.
+All55other payload members incl11private/33media/core/forms/config/SEO exact6ca.
+Indexing remains OFF and ad collection denied. Coordinator reports external Ads
+setup/import-secondary/auto-tagging and GA4-SC link; no account verification or
+site activation here. Scope/copy/readiness/limitations and before-after table:
+operations/implementation/consent-modal-20261130-v3/READY_FOR_QA.md.
+Frozen exact build then independent canonical QA and new owner review pending.
+No push/PR/merge/deploy/public site access/providers/messages. Local CRM only,
+service notifications disabled; source writer stops after freeze.
+
+## Permanent domain / GA4 owner candidate — 30 November 2026, v2
+
+Latest LOCAL candidate: codex/qs-permanent-domain-ga4-preview-20261130-v2,
+isolated from actual published main59dad0497d4a0add6e5880ed48654e6cb6bbbaed.
+Reused reviewed1a2e7564 SEO/consent work while retaining latest dd0afe75 backend:
+all11private files,33media, styles/content/formsCSS equal main59 bytes.
+Permanent canonical/OG/structured URLs now https://qshair.com.ua; configured
+G-5CKN1NH49Q direct gtag only, Enhanced Measurement off per coordinator.
+Indexing separately remains OFF (noindex/Disallow/empty sitemap); configured
+measurement still requires visitor analytics consent. Ads import not approved.
+No live activation, real Google/provider request, push, merge or deployment.
+
+Owner preview http://127.0.0.1:8068/__owner uses one explicit loopback-only
+runtime config derivative and inert event sink, disposable mock backend/state.
+The wrapper warns that forms/events are demonstrations: synthetic inputs only.
+/release/ serves all exact production candidate files separately. Preview PID69677
+retained with fresh mock state after author tests; all earlier previews preserved.
+Author UI390/1440: consent grant/refusal/revoke, one synthetic acknowledged lead,
+reload dedup; network capture Google0/provider0/one LOCAL mock POST. Backend
+two-origin9tests, metadata3, core/forms10groups and adapter7groups pass locally.
+Cases/videos remain equal; portrait clipping intact. These are author checks,
+not independent QA or exact owner approval. New packet and external freeze:
+operations/implementation/domain-ga4-preview-20261130-v2/READY_FOR_QA.md.
+
+Attribution remains UNVERIFIED: existing URL/referrer sanitation and separate
+ad consent/import restrictions need an explicit Ads decision plus real receipt
+testing. Do not claim Ads conversions ready. Two current HTTPS HEADs show no
+CSP; adjacent conditional operator proposal is not applied or live-validated.
+Root routes exact frozen build to canonical independent QA, then owner review.
+Supported terminal/local CRM only, external notifications disabled. The older
+foundation section below describes its historical unset-ID/draft version.
+
+## Local SEO/consent/measurement foundation — 30 November 2026
+
+Isolated741descendant codex/qs-seo-measurement-foundation-20261130. One reviewed
+site-settings config generates accurate UA metadata/OG/HairSalon/robots/sitemap;
+draft temporarycanonical/noindex/Disallow preserved. Candidate domain unverified,
+launchorigin/GA4ID unset and measurement disabled. One consent-gated Google tag
+path; no PII/quote revenue, engagement separate from server-delivered callback.
+Session fingerprint dedup; no backend-wide delivery/counting claim. UA consent/
+revocation/privacy text and separate explicit Maps loading; no automatic Google.
+
+Real mobile baseline6initialMP4requests→0 via near-block metadata preparation;
+native manualPlay/pause retained, media/styles/content/private bytes unchanged.
+Author390/1440 UI and actual core/adapter/forms mocked status tests cover invalid
+config/no-consent/revoke/storage/unknown/delivered/dedup. No realPOST/Googlehits.
+Full READY/README: operations/implementation/seo-measurement-20261130-v1.
+Mock8067 retained;13oldpreviews/freezes/tabs preserved. Exact freeze/build/allowlist
+then root independentQA/ownerreview. Domain/DNS/accounts/IDs/Adsimport/SearchConsole/
+servingpolicy/activation remain coordinator follow-up. No publication authority.
+LocalCRMrequired/externalnotificationsdisabled; sourcewriter stops at freeze.
+
 Night Luxury — immersive dark authentic photo, studio inset and image-led bento service cards with native grouped price details.
 
 Separate branch codex/qs-visual-b-noir from fresh main bd5044c. Preview:
