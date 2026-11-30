@@ -300,13 +300,6 @@ function renderTeam(entries) {
     card.append(portrait,copy);list.append(card);
   });
 }
-function renderReviews(entries) {
-  const list=document.getElementById('review-list');
-  const valid=Array.isArray(entries)?entries.filter(r=>r&&r.status==='ready'&&text(r.quote)&&text(r.author,100)&&(()=>{try{return new URL(r.source_url).protocol==='https:';}catch{return false;}})()).slice(0,8):[];
-  if(!valid.length)return;
-  list.replaceChildren();
-  valid.forEach(review=>{const card=node('article','review-card');card.append(node('blockquote','',text(review.quote,1200)),node('p','review-author',text(review.author,100)));const link=node('a','text-link','Прочитати оригінал ↗');link.href=review.source_url;link.target='_blank';link.rel='noopener noreferrer';card.append(link);list.append(card);});
-}
 function renderFAQ(entries) {
   const valid=Array.isArray(entries)?entries.filter(item=>item&&text(item.question,180)).slice(0,12):[];
   if(!valid.length)return;
@@ -317,7 +310,7 @@ renderCases([]);renderTeam([]);
 try {
   const content = window.qsStudioContent;
   if(content?.schema!=='qs.content.v1')throw Error('schema');
-  renderCases(content.cases);renderTeam(content.team);renderReviews(content.reviews);renderFAQ(content.faq);scheduleBooking();
+  renderCases(content.cases);renderTeam(content.team);renderFAQ(content.faq);scheduleBooking();
 } catch {
   document.getElementById('content-load-status').textContent='Нові матеріали поки недоступні. Поточні роботи, прайс та контакти залишаються доступними.';
 }

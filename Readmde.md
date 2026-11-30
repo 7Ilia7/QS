@@ -298,3 +298,26 @@ operations/implementation/remove-secondary-gallery-20261130-v1/READY_FOR_QA.md.
 Writer stops at freeze; canonical focused QA then refreshed owner review pending.
 0submissions; local CRM required/external notifications disabled. No push/PR,
 merge/deploy/server/settings changes.
+
+# Remove trust/public sources section — 30 November 2026
+
+Owner requested entire “Довіра / відкриті джерела” section removal from current
+a2cfee5 combined team candidate. Deleted section HTML, exclusive review renderer
+and call, and dedicated trust/review CSS. Shared badges/FAQ and hidden private
+review form preserved. Isolated descendant codex/qs-team-without-trust-20261130;
+same pending feature, previous archives/previews unchanged.
+
+Other50product files/private11/all33media and allowlist exact. Four team profiles,
+four comparisons, videos, calculator/prices/backend/forms/hours unchanged.
+Author source/HTTP checks and desktop/mobile DOM confirm no trust nodes or dead
+anchors, steps directly adjacent FAQ, no overflow,4cases/4team/5FAQ.
+Comparison work1 opened1/4; close/focus/range unverified after Chrome disconnected.
+Screenshot timeout/blank capture means visual painting NOT verified; independent
+focused QA must cover desktop/mobile continuity and comparison closing/focus.
+
+Full exact source/archive/freeze/READY:
+operations/implementation/remove-trust-20261130-v1/READY_FOR_QA.md.
+New mock-only8061 PID94193 retained, old8060/8058 and all archives preserved.
+Writer stops at freeze; canonical focused QA then refreshed owner review pending.
+0submissions; external notifications disabled/localCRMrequired; no publication,
+push/PR/merge/deploy/provider/settings changes.
