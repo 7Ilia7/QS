@@ -409,3 +409,22 @@ PID10682 remains; eleven old previews/tabs/archives preserved. Source writer sto
 at freeze. Global section/team vertical spacing belongs separate next task;
 root combines successor before canonical independent QA and owner visual review.
 0submissions/localCRMrequired/externalnotificationsdisabled; no publication.
+
+# Balanced section vertical spacing — 30 November 2026
+
+Owner requested closer team top/bottom and a review of large section gaps.
+Isolated codex/qs-section-vertical-spacing-20261130 from exact1e3dd6f adds only
+landing CSS spacing: general72pxdesktop/44mobile, team64/40, closer about/services,
+section headers/steps/map. Compact hero and sticky/header/footer clearance retained.
+
+Author actual1440/390 before/after metrics and native nonblank screenshots pass.
+All4case/all6video dimensions match parent to0.1px;33media/private11/other52files
+exact. Team clip/content/order intact; removed blocks absent. Anchors safely below
+header,390sticky insideviewport/hittable, mobileviewer original02/range51/Escape/
+opener pass. No broad matrix/device/Safari/negative/manualPlay replay on finalsource.
+
+Combined READY operations/implementation/section-spacing-20261130-v1/READY_FOR_QA.md
+and external fullbuild/freeze bind equalmedia plus final section spacing. Mock8066
+PID12030 retained;12oldpreviews/tabs/freezes preserved. Sourcewriter stops at freeze;
+root routes ONE independent canonical combinedQA then exact owner visual review.
+LocalCRMrequired/externalnotificationsdisabled;0submissions/no publication.

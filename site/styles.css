@@ -301,3 +301,19 @@ body.case-view-open{overflow:hidden}
 @media(max-width:1000px){#extensions .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){#case-list .case-card-caption{height:41px;min-height:41px}}
 @media(max-width:600px){#extensions .video-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* A closer section rhythm; keep component geometry and sticky-header clearance. */
+main>.section{padding-block:72px}
+main>.noir-about{padding-block:56px}
+main>.noir-services{padding-top:48px}
+main>#team{padding-block:64px}
+main>.section .section__head{margin-bottom:34px}
+main>.section .steps{margin-top:32px}
+main>#contact .map-section{margin-top:48px}
+@media(max-width:760px){
+  main>.section{padding-block:44px}
+  main>.noir-about,main>.noir-services,main>#team{padding-block:40px}
+  main>.section .section__head{margin-bottom:24px}
+  main>.section .steps{margin-top:24px}
+  main>#contact .map-section{margin-top:32px}
+}
