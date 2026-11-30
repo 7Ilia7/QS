@@ -345,6 +345,28 @@ Mock8062PID98359 retained; old8061/8060/8058 and all archives preserved.
 Writer stops after freeze;0submissions;localCRMrequired/externalnotifications
 disabled; no push/PR/merge/deploy/provider/settings changes.
 
+# Fix portrait canvas overflow after independent HOLD — 30 November 2026
+
+Canonical QA508960 confirmed QS-QA-20261130-TEAM-MATTE-OVERFLOW on exactd3a67e4:
+content projection was correct but wrapper overflow remained visible, so technical
+canvas still painted/hit outside. Prior QA/HOLD/source/archive preserved.
+Isolated codex/qs-team-portrait-overflow-fix-20261130 adds only overflow:hidden to
+the calculated portrait wrapper. No geometry/media/layout/copy changes.
+
+Author real1440/390 checks all4portraits and900/320Оля: outside2px no img,
+inside1px correct img; computedoverflowhidden, nonblank desktop/mobile screenshots,
+full realphoto bounds/ratio unchanged. One404Руслана caption remains inside/
+text readable/other3photosload;320viewer/range51/Escape/focus/unlock pass.
+Other52productfiles/private11/all33media/allowlist and allotherCSS exact.
+
+New fullbuild/freeze/READY:
+operations/implementation/team-overflow-fix-20261130-v1/READY_FOR_QA.md.
+Mock8064PID5483 retained; temporary8065PID5841 stopped, tenoldpreviews/HOLD intact.
+Sourcewriter stops at freeze; root routes exact focused canonical retest plus
+affected regression. Old QA HOLD not relabelled; ownerreview stillpending.
+0submissions/localCRMrequired/externalnotificationsdisabled; no publication,
+push/PR/merge/deploy/provider/settings/shared-service changes.
+
 # Flush team portrait framing; final combined candidate — 30 November 2026
 
 Owner requested removal of small technical fields around team photos. CSS-only

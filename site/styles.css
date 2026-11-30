@@ -280,7 +280,7 @@ body.case-view-open{overflow:hidden}
 @media(max-width:600px){#extensions .video-grid{grid-template-columns:minmax(0,320px)}#case-list .case-card-caption{padding:9px 12px}#case-list .case-title{font-size:20px}#case-list .case-card-open{font-size:9px}}
 
 /* Display the original portrait content, excluding only its recorded canvas padding. */
-.team-profiles .team-portrait{padding:0;border:0;max-height:none;aspect-ratio:var(--portrait-width,640)/800}
+.team-profiles .team-portrait{padding:0;border:0;max-height:none;aspect-ratio:var(--portrait-width,640)/800;overflow:hidden}
 .team-profiles .team-portrait:has(img[src="img/optimized/team-olena.webp"]){--portrait-width:619;--portrait-offset:10}
 .team-profiles .team-portrait:has(img[src="img/optimized/team-ruslana.webp"]){--portrait-width:622;--portrait-offset:9}
 .team-profiles .team-portrait:has(img[src="img/optimized/team-anhelina.webp"]){--portrait-width:616;--portrait-offset:12}
