@@ -601,3 +601,20 @@ and external fullbuild/freeze bind equalmedia plus final section spacing. Mock80
 PID12030 retained;12oldpreviews/tabs/freezes preserved. Sourcewriter stops at freeze;
 root routes ONE independent canonical combinedQA then exact owner visual review.
 LocalCRMrequired/externalnotificationsdisabled;0submissions/no publication.
+
+## Apex-only SEO indexing candidate — 1 December 2026
+
+Separate local branch from published85083d1; only indexing flag/generator outputs
+change in product source (4publicmembers,53preserved incl11private). Existing
+sitemap selection remains apex root only; privacy policy/business content and
+GA/consent/Ads settings unchanged. Proposed exact temporary-host Caddy header
+and matching error-route header preserve home/www/API and other text bytes.
+Native2.6.2 two-host loopback previews8073/8074 with real header matching and
+isolated forms/metrics; captured headers page,136HTTP assertions and actual
+desktop/mobile browser checks pass.85release/metadata and32backend tests pass;
+draft/closed production behavior remains tested. Full deterministic commit-bound
+build/freeze/READY external; source writer stops after freeze, previews retained.
+No SSH/push/PR/merge/deploy/SearchConsole/Ads/server or real-provider actions.
+Future ordering: temp noindex header verified before main merge/indexable source;
+rollback non-indexable contents before any guard removal. Independent QA/owner
+review and production activation remain separate. LocalCRM/notificationsdisabled.

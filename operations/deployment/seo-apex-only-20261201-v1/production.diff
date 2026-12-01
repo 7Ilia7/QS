@@ -1,0 +1,21 @@
+--- baseline-QS.Caddyfile
++++ candidate-QS.Caddyfile
+@@ -1,4 +1,9 @@
+ qshair.com.ua, quality-service-hair.165-245-223-138.sslip.io {
++    @qs_temporary_noindex host quality-service-hair.165-245-223-138.sslip.io
++    header @qs_temporary_noindex {
++        X-Robots-Tag "noindex"
++        defer
++    }
+     @home_alias path_regexp home_alias ^/home/?$
+     handle @home_alias {
+         header Cache-Control "no-store"
+@@ -37,6 +42,8 @@
+         output discard
+     }
+     handle_errors {
++        @qs_temporary_error host quality-service-hair.165-245-223-138.sslip.io
++        header @qs_temporary_error X-Robots-Tag "noindex"
+         header Content-Type application/json
+         header Cache-Control no-store
+         respond "{\"error\":\"proxy_unavailable\",\"retry_safe\":false}" 502
