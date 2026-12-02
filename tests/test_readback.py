@@ -155,7 +155,7 @@ socket.getaddrinfo=blocked
                     self.assertLess(time.monotonic()-started,3)
                     sleep.assert_not_called()
                 value=json.loads(marker.read_text())
-                self.assertEqual(value['host'],'quality-service-hair.165-245-223-138.sslip.io')
+                self.assertEqual(value['host'],'qshair.com.ua')
                 self.assertFalse(marker.with_suffix('.returned').exists())
                 with self.assertRaises(ChildProcessError): os.waitpid(value['pid'],os.WNOHANG)
 
