@@ -1,0 +1,5 @@
+@qs_temporary_noindex host quality-service-hair.165-245-223-138.sslip.io
+header @qs_temporary_noindex {
+    X-Robots-Tag "noindex"
+    defer
+}

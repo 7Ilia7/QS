@@ -3,7 +3,7 @@
   "mode": "production",
   "canonical_origin": "https://qshair.com.ua",
   "domain_ownership_verified": true,
-  "indexing_enabled": false,
+  "indexing_enabled": true,
   "measurement": {
     "enabled": true,
     "ga4_id": "G-5CKN1NH49Q",

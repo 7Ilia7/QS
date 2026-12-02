@@ -7,9 +7,24 @@ class MetadataTests(unittest.TestCase):
     def test_current_permanent_candidate(self):
         check();out=outputs()
         for name in ['site/index.html','site/privacy.html']:
-            self.assertIn('noindex',out[name]);self.assertIn('https://qshair.com.ua/',out[name]);self.assertNotIn('.sslip.io',out[name])
-        self.assertIn('Disallow: /',out['site/robots.txt']);self.assertNotIn('<loc>',out['site/sitemap.xml'])
-        self.assertTrue(self.c['measurement']['enabled']);self.assertEqual(self.c['measurement']['ga4_id'],'G-5CKN1NH49Q');self.assertFalse(self.c['indexing_enabled'])
+            self.assertIn('content="index, follow"',out[name]);self.assertIn('https://qshair.com.ua/',out[name]);self.assertNotIn('.sslip.io',out[name])
+        self.assertIn('Allow: /',out['site/robots.txt']);self.assertNotIn('Disallow:',out['site/robots.txt'])
+        self.assertIn('Sitemap: https://qshair.com.ua/sitemap.xml',out['site/robots.txt'])
+        import xml.etree.ElementTree as ET
+        urls=ET.fromstring(out['site/sitemap.xml']).findall('{*}url/{*}loc')
+        self.assertEqual([u.text for u in urls],['https://qshair.com.ua/'])
+        self.assertTrue(self.c['measurement']['enabled']);self.assertEqual(self.c['measurement']['ga4_id'],'G-5CKN1NH49Q');self.assertTrue(self.c['indexing_enabled'])
+    def test_closed_production_and_draft_still_reject_indexing(self):
+        configs=[self.c|{'indexing_enabled':False}, self.c|{'mode':'draft','canonical_origin':'https://fixture.invalid','domain_ownership_verified':False,'indexing_enabled':False,'measurement':{'enabled':False,'ga4_id':None,'enhanced_measurement_disabled':False,'ads_import_approved':False}}]
+        for c in configs:
+            with self.subTest(mode=c['mode']),tempfile.TemporaryDirectory() as d:
+                root=Path(d);(root/'release').mkdir();(root/'site').mkdir();(root/'release/site-settings.json').write_text(json.dumps(c))
+                for name in ['index.html','privacy.html']:(root/'site'/name).write_text((ROOT/'site'/name).read_text())
+                out=outputs(root)
+                for name in ['site/index.html','site/privacy.html']:self.assertIn('noindex, nofollow, noarchive',out[name])
+                self.assertIn('Disallow: /',out['site/robots.txt']);self.assertNotIn('<loc>',out['site/sitemap.xml'])
+                if c['mode']=='draft':
+                    with self.assertRaises(ValueError):validate(c|{'indexing_enabled':True})
     def test_independent_indexing_and_measurement(self):
         c=copy.deepcopy(self.c);c['indexing_enabled']=True;c['measurement']['enabled']=False
         self.assertEqual(validate(c),'https://qshair.com.ua')
