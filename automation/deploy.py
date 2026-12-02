@@ -16,7 +16,7 @@ import urllib.request
 from release_lib import SHA, HASH, MAX_BYTES, canonical, digest, require, verify_archive
 from delivery_policy import validate_delivery, is_new_auto_run, selected_head_is_current, TERMINAL_PHASES
 
-ORIGIN = 'https://quality-service-hair.165-245-223-138.sslip.io'
+ORIGIN = 'https://qshair.com.ua'
 HOST = '165.245.223.138'
 GET_TIMEOUT = 25
 RESOURCE_BUDGET = 90

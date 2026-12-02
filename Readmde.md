@@ -618,3 +618,11 @@ No SSH/push/PR/merge/deploy/SearchConsole/Ads/server or real-provider actions.
 Future ordering: temp noindex header verified before main merge/indexable source;
 rollback non-indexable contents before any guard removal. Independent QA/owner
 review and production activation remain separate. LocalCRM/notificationsdisabled.
+
+# 2026-12-02 — Temporary origin retirement, local candidate
+
+Prepared isolated branch from fe71af43: apex-only release readback plus exact old-host HTTP/HTTPS410 and existing single-origin service configuration. Production unchanged; no push/merge/SSH/deploy or live submissions.
+
+New apex verifier actually matched all46 public files against the trusted CI44 manifest via normal TLS. Candidate checks: 89 release tests,32 backend tests,51 local GET/HEAD,12 actual HTTP router checks and3 isolated Chrome groups passed. No local TLS handshake or production single-origin activation claimed. Product payload remains51e15d50f17b358845dbb0cb4bae29b26242033393bf3641d13c2da05b00b918.
+
+Preview retained at http://127.0.0.1:8076/ (site), http://127.0.0.1:8077/ (410), http://127.0.0.1:8076/__owner (checks). Exact configuration, release order, bounded future forms restart and rollback are documented in operations/deployment/temporary-retirement-20261202-v1/README.md. Independent QA and owner activation approval are pending.
