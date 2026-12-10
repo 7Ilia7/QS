@@ -1,0 +1,28 @@
+{
+  "owner_source": "/Users/a1/.codex/visualizations/2026/10/05/01a10ca1-9e6d-7b13-b362-7fc1c3b99001/qs-about-cover-20261210/owner-cover.png",
+  "owner_sha256": "c282be717241d97ab15c22b795d0dd4bd25443096716db74efc2953b2d451166",
+  "original_dimensions": [
+    1672,
+    941
+  ],
+  "conversion": "macOS sips AVIF quality80 maxDimension640/1120/full1672; full-frame resampling/encoding only, no retouch/AI/crop/upscale",
+  "outputs": [
+    {
+      "path": "img/optimized/about-cover-1120.avif",
+      "bytes": 89847,
+      "sha256": "4773afd9aceace544901146e4e77908a3764b81738a3db2d866a03187d1dacc0"
+    },
+    {
+      "path": "img/optimized/about-cover-1672.avif",
+      "bytes": 178005,
+      "sha256": "f8cfdb70bac2721f49348b4b1e263a18dcbd633356f9ca5ecc02b74784723498"
+    },
+    {
+      "path": "img/optimized/about-cover-640.avif",
+      "bytes": 35770,
+      "sha256": "2c0ba4b47a9a48800432ada04420471419184218b0e5dc502df6d70183baa18b"
+    }
+  ],
+  "annotated_reference": "reference only, not shipped",
+  "encoding_note": "Initial JPEG encoding failed unchanged TOKEN scan due standard DHT false positive; final AVIF passed scan, no security code changes."
+}

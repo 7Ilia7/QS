@@ -1,3 +1,111 @@
+# Services photo mosaic — 10 December 2026 LOCAL
+
+New local task qs-services-photo-mosaic-local-20261210-v1 on the same attached
+codex/qs-about-cover-20261210-v1, basef36eb149. Owner approved services-layout.jpg
+and five exact originals:8593extensions/8768styling/9499plain care/9504color/5911bio.
+Opaque full-frame WebP480/1120, ten files706810bytes, nativeHEIC→PNG max2240 then
+Pillow13 RGB86/method6/LANCZOS.9499clockwise90 to match upright owner mock; no
+retouch/AI/crop/upscale in assets. Original source hashes/mapping in manifest.
+
+Desktop closed grid1tallleft spanning2rows +4equalright2x2; tablet2columns and
+mobile1column/extensions3:4. Care photo contains entire long hair with neutral
+wall-colored side fields; other photos crop only surrounding context with chosen
+object positions. Existing titles/prices/supplementary copy and arrows retained.
+JS progressively enhances native details into real disclosure buttons and one
+full-width price region below stable grid; heading focus on open, close/Escape
+restore card focus. NoJS keeps five native exclusive details. Every8tables/25price
+rows and both calculator/contact links remain exact base/static/rendered DOM.
+About markup/media/styles outside added service rules and unrelated JS/content/
+backend/forms/measurement/config/security unchanged. No new dependencies in site.
+
+Author real Chrome1440/900/390/320: all5open/close/fullwidth, switch/toggle, Enter/
+Space/Tab/Escape/focus and keyboard horizontal table scroll passed; no page
+overflow. All10WebPs actual browser sampled10000opaque pixels each; native
+desktop/tablet/mobile screenshots inspected. Native fallback5details/8tables/
+25rows works. Temporary metrics/script-disable overrides restored, old80%zoom
+retained. Wrong document-coordinate mobile clip retained as non-PASS history.
+Complete fresh23HTTP all8093local/0API/POST/external. No real form/provider/Google.
+
+New safe exact-static owner preview http://127.0.0.1:8093/#services PID4836.
+Previous8091 serves frozen f36 public archive (PID4439) independently of changing
+worktree; all prior freeze/QA/commits recoverable, unrelated listeners/tabs intact.
+Source/metadata/syntax/scoped preservation checks and standard clean build frozen
+externally in qs-services-mosaic-20261210-v1 with READY, per-file source/archive/
+HTTP proof and port map. Source writer stops after freeze; independent QA and new
+owner local review pending. No push/PR/merge/deploy/Ads/forms/external sends.
+Local CRM required, service notifications disabled.
+
+# About desktop paint repair — 10 December 2026 LOCAL
+
+New handoff evt-owner-07432dd8883fa481b3e5b449, same isolated attached feature
+branch codex/qs-about-cover-20261210-v1, descendant of frozen b79261e.
+Independent QA2e40ffd confirmed About1672AVIF had0/14400 nontransparent sampled
+pixels in headful/headless Chrome despite200/decode. Previous author1440 atDPR0.8
+selected1120 and missed full-size paint. Old source/archive/report preserved;
+scratch encoding selected while QA read original; source/8091 changed only after
+actual QA completed/released receipt (prior-QA-terminal.json).
+
+Replace only three AVIF About files/URLs/allowlist entries with opaque RGB WebP.
+Owner PNG hash c282be71 unchanged, full frame/wordmark/portrait retained; Pillow13
+quality88/method6/LANCZOS downscale, no retouch/AI/crop/upscale. Files640x360=41832B,
+1120x630=103146B,1672x941=183022B. Existing About layout/copy/CTA/inset removal,
+CSS/scripts/content/prices/forms/backend/config and every other media unchanged.
+
+Actual final native Chrome via CUA: normal8091/#about1440 CSS/DPR1 selects1672webp,
+14400/14400 opaque, min/maxalpha255,9228 colorful pixels,maxRGB253; same atDPR2.
+390/320 DPR1 select640webp,14400opaque/9348colorful; standalone1120 full frame
+14400opaque/9282colorful. All screenshots inspected;200 image/webp evidence for
+all3assets. Existing80percent zoom preserved; temporary per-tab metrics yielded
+measured DPR1/2 then cleared, no browser flags/settings/security changes.
+Read-only detached OffscreenCanvas sampled actual image; native viewport CDP
+captures used (document-coordinate screenshot clip was blank in scratch and is
+not PASS evidence). Earlier mid-scroll captures retained separately. No persistent
+DOM modifications. No headless author run; coordinator routes independent retest.
+
+Stable safe static owner URL http://127.0.0.1:8091/#about PID96804, original preview
+replaced after QA released; exact public files/no derivatives/backend. Complete
+fresh reload18HTTP all-local/0external/API/POST; earlier73request ring capture
+truncated, retained as partial history only. Scratch8092 retired after checks.
+Source/metadata/standard build and per-file payload/HTTP identity frozen externally
+in qs-about-paint-fix-20261210-v1. Independent fix QA/new owner review PENDING.
+Source writer stopped after freeze; no push/PR/merge/deploy/Ads/provider sends.
+Local CRM required; service notifications disabled.
+
+# About owner cover — 10 December 2026 LOCAL
+
+Isolated codex/qs-about-cover-20261210-v1 from fetched main
+abf0be89b40214b710f839f9d39a657fdde675a8 in
+/Users/a1/.codex/worktrees/qs-about-cover-20261210-v1/QS (attached to chat).
+Only #about changed: the owner's verified PNG became responsive full-frame AVIFs
+640/1120/1672 wide via native sips AVIF quality80, without retouching/AI/cropping.
+Original baked-in Quality Service and entire portrait retained. Existing story
+and CTA moved below photo to avoid overlay collision, desktop two columns/mobile
+one column. The bottom-right inset figure/frame/caption and photo shade are
+removed from markup; existing other About copy/principles and CTA unchanged.
+CSS changes scoped to cover/story descendants. Main hero, following sections,
+scripts/content/prices/backend/forms/measurement/config and all old media intact.
+Explicit release allowlist adds only three AVIF assets; owner original/reference
+remain outside shipped site. Asset provenance in implementation manifest.
+
+Safe exact-static preview http://127.0.0.1:8091/#about PID93875 retained. Public
+allowlist only; preview headers block connect/frame/form, no backend/credentials.
+Actual Chrome CSS1440/900/390/320: image loaded, full frame/contain/static position,
+story below image, inset absent, no horizontal overflow. Existing services CTA
+navigated correctly. Complete captured67HTTP all local/0external/API/POST.
+Browser80percent zoom preserved; viewport compensated then reset; owned new tab
+retained, all old tabs/servers/checkouts untouched. Screenshots are real rendered
+content clips; fixed mobile booking may be visible and initial scrolling captures
+are separate from settled geometry. Existing videos not tested: safe preview
+denies fetch preparation, no change to their product source. No form submission,
+consent mutation, provider or production action. Source references/metadata checks
+and exact scope-preservation checks PASS. Standard clean-HEAD build/freeze and
+per-file HTTP proof supplied externally; independent QA and owner review pending.
+Initial JPEG build1d3c42d stopped at credential_pattern: standard DHT table
+bytes matched the token regex. No credential/security code changed. Final
+responsive AVIF encoding avoids that false positive and reduces image bytes;
+source/provenance and real rendered evidence refreshed on final candidate.
+No push/PR/merge/deploy. Local CRM required, service notifications disabled.
+
 # Studio-confirmed FAQ — 10 December 2026 LOCAL
 
 Isolated codex/qs-studio-faq-five-20261210-v1 from fetched exact main

@@ -44,6 +44,53 @@ document.addEventListener('keydown', event => {
   controls[next].focus();
 });
 
+// Services: native details fallback, enhanced stable photo grid and full-width price.
+function setupServiceMosaic() {
+  const grid = document.getElementById('pricing'), host = document.getElementById('service-price-panels');
+  if (!grid || !host) return;
+  const sources = [...grid.querySelectorAll(':scope > details')];
+  if (sources.length !== 5 || sources.some(card => !card.querySelector('summary'))) return;
+  let active = null;
+  const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+  function closePrices(restoreFocus = false) {
+    if (!active) return;
+    const previous = active;
+    previous.panel.hidden = true;
+    previous.button.setAttribute('aria-expanded', 'false');
+    active = null;
+    if (restoreFocus) {
+      previous.button.focus({preventScroll: true});
+      previous.button.scrollIntoView({behavior: motion(), block: 'nearest'});
+    }
+  }
+  const entries = sources.map((source, index) => {
+    const summary = source.querySelector('summary');
+    const title = [...summary.querySelector('.noir-service-title').childNodes].filter(node => node.nodeType === Node.TEXT_NODE).map(node => node.textContent).join('').trim();
+    const button = document.createElement('button');
+    button.type = 'button';button.className = 'service-card service-card-' + index;button.id = 'service-card-' + index;
+    button.setAttribute('aria-expanded', 'false');button.setAttribute('aria-controls', 'service-price-' + index);button.setAttribute('aria-label', title + ' — прайс');
+    button.append(...summary.childNodes);
+    const panel = document.createElement('section');
+    panel.className = 'service-price-panel';panel.id = 'service-price-' + index;panel.hidden = true;
+    panel.setAttribute('role', 'region');panel.setAttribute('aria-labelledby', 'service-price-title-' + index);
+    const header = document.createElement('div');header.className = 'service-price-header';
+    const heading = document.createElement('h3');heading.id = 'service-price-title-' + index;heading.textContent = title;heading.tabIndex = -1;
+    const close = document.createElement('button');close.type = 'button';close.className = 'service-price-close';close.textContent = 'Закрити ×';close.setAttribute('aria-label', 'Закрити прайс: ' + title);
+    header.append(heading, close);panel.append(header, ...[...source.childNodes].filter(node => node !== summary));
+    const entry = {button, panel, heading};
+    button.addEventListener('click', () => {
+      if (active === entry) { closePrices(true); return; }
+      closePrices();active = entry;panel.hidden = false;button.setAttribute('aria-expanded', 'true');
+      heading.focus({preventScroll: true});panel.scrollIntoView({behavior: motion(), block: 'start'});
+    });
+    close.addEventListener('click', () => closePrices(true));
+    panel.addEventListener('keydown', event => {if (event.key === 'Escape') {event.preventDefault();closePrices(true);}});
+    return entry;
+  });
+  grid.replaceChildren(...entries.map(entry => entry.button));host.replaceChildren(...entries.map(entry => entry.panel));grid.classList.add('is-enhanced');
+}
+setupServiceMosaic();
+
 // Work-only estimate is a live draft; the backend derives its own monetary totals.
 const calc = document.getElementById('calcForm');
 const grams = document.getElementById('calc-grams');
