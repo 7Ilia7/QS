@@ -312,7 +312,18 @@ function renderFAQ(entries) {
   const valid=Array.isArray(entries)?entries.filter(item=>item&&text(item.question,180)&&['ready','existing-facts'].includes(item.status)&&text(item.answer,1600)).slice(0,12):[];
   if(!valid.length)return;
   const list=document.getElementById('content-faq');list.replaceChildren();
-  valid.forEach(item=>{const d=node('details');d.append(node('summary','',text(item.question,180)));d.append(node('p','',text(item.answer,1600)));list.append(d);});
+  valid.forEach(item=>{
+    const d=node('details'),answer=node('div','faq-answer');
+    d.append(node('summary','',text(item.question,180)));answer.append(node('p','',text(item.answer,1600)));
+    (Array.isArray(item.paragraphs)?item.paragraphs:[]).slice(0,6).forEach(value=>{if(text(value,1600))answer.append(node('p','',text(value,1600)));});
+    const points=(Array.isArray(item.items)?item.items:[]).filter(point=>text(point?.label,100)&&text(point?.text,1200)).slice(0,12);
+    if(points.length){
+      const items=node('ul','faq-answer-list');
+      points.forEach(point=>{const li=node('li');li.append(node('strong','',text(point.label,100)+'. '),document.createTextNode(text(point.text,1200)));items.append(li);});
+      answer.append(items);
+    }
+    d.append(answer);list.append(d);
+  });
 }
 renderCases([]);renderTeam([]);
 try {
