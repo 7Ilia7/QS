@@ -1,0 +1,27 @@
+{
+  "owner_source": "/Users/a1/.codex/visualizations/2026/10/05/01a10ca1-9e6d-7b13-b362-7fc1c3b99001/qs-about-cover-20261210/owner-cover.png",
+  "owner_sha256": "c282be717241d97ab15c22b795d0dd4bd25443096716db74efc2953b2d451166",
+  "original_dimensions": [
+    1672,
+    941
+  ],
+  "conversion": "macOS sips JPEG quality85, maxDimension640/1120 and full1672; full-frame, only resampling/encoding, no retouch/AI/crop/upscale",
+  "outputs": [
+    {
+      "path": "img/optimized/about-cover-1120.jpg",
+      "bytes": 193721,
+      "sha256": "917e95f018ccdce3e2c32a7028e2193a5396df027ed93e03ab078a81e7ec3a37"
+    },
+    {
+      "path": "img/optimized/about-cover-1672.jpg",
+      "bytes": 387733,
+      "sha256": "27ac6d1f4fdf6d05624fb93298f27510d2449f9cce7db2516f5d4364bc3e7f19"
+    },
+    {
+      "path": "img/optimized/about-cover-640.jpg",
+      "bytes": 74984,
+      "sha256": "faa170bf37eb646e2f8e64de906b6381eb8d013ccb3d3a8ce3f7d7a31db05b3c"
+    }
+  ],
+  "annotated_reference": "reference only, not shipped"
+}
