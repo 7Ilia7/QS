@@ -1,3 +1,39 @@
+# Studio-confirmed FAQ — 10 December 2026 LOCAL
+
+Isolated codex/qs-studio-faq-five-20261210-v1 from fetched exact main
+a483556fc4a68ba5f4a1b9dcce304a69ac40777d. Five owner-supplied Ukrainian answers
+cover grams,3–6h extensions/3–5h correction, average2–3month correction/signs,
+care and circumstances needing individual discussion. Existing price/inclusion
+answer and every service price remain exact. Six native accordion entries total.
+Long care is eight labelled list items; individual considerations seven. No
+diagnosis, safety promise or extra studio fact. Existing navigation/style retained.
+
+content-data supports optional paragraphs/items; FAQ renderer safely creates text
+nodes/native lists, same content is in static HTML fallback. No separate FAQPage
+schema existed; HairSalon/SEO/settings unchanged. CSS additions target FAQ only.
+All HTML outside FAQ, JS outside renderer and non-FAQ content data are byte/value
+equal base. Old numeric price/inclusion data preserved.
+
+Retained exact static preview http://127.0.0.1:8090/#faq PID84907: all public files
+unchanged at runtime, no config derivative/backend. Forms/analytics connections
+blocked by preview-only CSP, production config also inactive on localhost.35HTTP
+all local,0POST/API/external in complete author capture. Occupied8073/8074 and all
+old services/tabs untouched; one new Chrome tab retained because IAB unavailable.
+Actual CSS390x844 and320x567 checked without overflow; native Enter/Space toggle
+works, care font13/line22.1px. Existing Chrome80%zoom retained, viewport compensated
+then reset. Default emulated capture returned blank; inspected document-coordinate
+content clips are actual visual evidence, not the retained blank attempts.
+Default desktop2160x1202 directFAQ anchor settles below header, six closed rows.
+
+Dynamic data/static fallback/real DOM all six answers match;8care/7individual
+items and old inclusion object exact.3metadata tests, drift/source/JS syntax and
+standard allowlist build are recorded in the scoped QA packet. Full unrelated
+backend/historical regression not replayed. Source writer stops at exact freeze;
+independent QA/new owner local review pending. READY and exact identities:
+operations/implementation/studio-faq-five-20261210-v1/READY_FOR_QA.md.
+No push/merge/deploy/prod/Ads/provider/real form/external service message. LocalCRM
+required, notifications disabled. The notes below are preserved history.
+
 # Local visual option B — 2 November 2026
 
 ## Prelaunch booking, address, FAQ and four-hands — 30 November 2026 LOCAL

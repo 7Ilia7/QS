@@ -317,3 +317,12 @@ main>#contact .map-section{margin-top:48px}
   main>.section .steps{margin-top:24px}
   main>#contact .map-section{margin-top:32px}
 }
+
+/* Studio FAQ answers: scoped paragraphs and scan-friendly care guidance. */
+.faq-list .faq-answer{font-size:13px;color:var(--muted);line-height:1.7;padding:0 34px 24px 0}
+.faq-list .faq-answer p+p{margin-top:14px}
+.faq-answer-list{margin:14px 0 0;padding-left:18px}
+.faq-answer-list li+li{margin-top:12px}
+.faq-answer-list li::marker{color:var(--gold)}
+.faq-answer-list strong{font-weight:500;color:var(--ink)}
+@media(max-width:760px){.faq-list .faq-answer{padding-right:14px}}
