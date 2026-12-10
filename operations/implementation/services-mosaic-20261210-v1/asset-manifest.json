@@ -1,0 +1,180 @@
+{
+  "conversion": "sips PNG max2240 full frame; Pillow13 RGB WebP86/method6 LANCZOS downscale; no retouch/AI/crop/upscale, metadata omitted",
+  "owner_mapping": [
+    {
+      "id": "8593",
+      "service": "Нарощування",
+      "source": "/Users/a1/Desktop/reference/блок про наращивание/IMG_8593.HEIC",
+      "source_sha256": "062d95f84155a7dccff97f42284fa3d92a5886fe90ca160b5dfbc3a5da78486f",
+      "decoded_upright_dimensions": [
+        1680,
+        2240
+      ],
+      "orientation": "native decode",
+      "outputs": [
+        {
+          "path": "img/optimized/service-8593-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 12636,
+          "sha256": "77396315b89cc5f08a76f35d46c4f2e19d83c519517c307ed2fa390e2ef52fc4",
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "path": "img/optimized/service-8593-1120.webp",
+          "width": 1120,
+          "height": 1493,
+          "bytes": 51312,
+          "sha256": "03a19bdd23adf9e3529f1d2d7e3957b5b84f9075130811bc2583b2082f7266f7",
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8768",
+      "service": "Стрижки й укладання",
+      "source": "/Users/a1/Desktop/reference/укладка стрижка/IMG_8768.HEIC",
+      "source_sha256": "c18c5f593f622e80a0128975c760e9698d26e74965d9f5ee51066599ffe35bec",
+      "decoded_upright_dimensions": [
+        1680,
+        2240
+      ],
+      "orientation": "native decode",
+      "outputs": [
+        {
+          "path": "img/optimized/service-8768-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 20634,
+          "sha256": "31cf92f0cb62e4c7bdad9476eb06478a51ddf68f0f85530d788765504732fb34",
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "path": "img/optimized/service-8768-1120.webp",
+          "width": 1120,
+          "height": 1493,
+          "bytes": 63222,
+          "sha256": "00eae2769389b40a49250809b8b6a6428218132359edcb3ca094918f3a176457",
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9499",
+      "service": "Догляд та реконструкція",
+      "source": "/Users/a1/Desktop/reference/красивые фото под разные случаи /IMG_9499.HEIC",
+      "source_sha256": "432b3ccfef9e2f726055a08a8b6175b80b77d8ffa7ed7b3ad8b93b720633c705",
+      "decoded_upright_dimensions": [
+        1680,
+        2240
+      ],
+      "orientation": "clockwise90 full frame",
+      "outputs": [
+        {
+          "path": "img/optimized/service-9499-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 42806,
+          "sha256": "abbe89b7e0f67e4eaa4dd38f7dfe3f5e59cdccfaed75019ea80ff1bdb1796b19",
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "path": "img/optimized/service-9499-1120.webp",
+          "width": 1120,
+          "height": 1493,
+          "bytes": 240728,
+          "sha256": "4ca9ba94f79f747f28a0eeec7522558ae7aea1b65d209e073ca4de71d7af529b",
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9504",
+      "service": "Фарбування",
+      "source": "/Users/a1/Desktop/reference/красивые фото под разные случаи /IMG_9504.JPG",
+      "source_sha256": "f0c7ae94a39cba9e3ebd4b3e81f200e3757b43940732b6c34fedb241a22846c1",
+      "decoded_upright_dimensions": [
+        1679,
+        2240
+      ],
+      "orientation": "native decode",
+      "outputs": [
+        {
+          "path": "img/optimized/service-9504-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 19064,
+          "sha256": "1a465f1dad6b335f04084022a5b0dc50c1e6bdca50c992b19332b112ebb55597",
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "path": "img/optimized/service-9504-1120.webp",
+          "width": 1120,
+          "height": 1494,
+          "bytes": 131482,
+          "sha256": "8e9ce10a1af6df8413d167f7dd1cc5088cc5373d35c5703e47f4812506a0d3c0",
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5911",
+      "service": "Біозавивка",
+      "source": "/Users/a1/Desktop/reference/биозавивка/IMG_5911.HEIC",
+      "source_sha256": "d691e828dcee1b4c18b4a2f684d909e40cc9b8673c25b2bc4aeb9f260e89fcce",
+      "decoded_upright_dimensions": [
+        1680,
+        2240
+      ],
+      "orientation": "native decode",
+      "outputs": [
+        {
+          "path": "img/optimized/service-5911-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 23842,
+          "sha256": "9267783e489aeae5e932d02d01dd127f0363db131b6ec6c93d46ebae9ce3836d",
+          "alpha": [
+            255,
+            255
+          ]
+        },
+        {
+          "path": "img/optimized/service-5911-1120.webp",
+          "width": 1120,
+          "height": 1493,
+          "bytes": 101084,
+          "sha256": "30136658f5214c66092320284e2d50652601b00d63ac326f3ee389a3e6001ffe",
+          "alpha": [
+            255,
+            255
+          ]
+        }
+      ]
+    }
+  ]
+}

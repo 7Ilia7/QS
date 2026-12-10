@@ -318,6 +318,39 @@ main>#contact .map-section{margin-top:48px}
   main>#contact .map-section{margin-top:32px}
 }
 
+/* Owner service mosaic, with native details fallback and a full-width price panel. */
+#pricing.services-mosaic:not(.is-enhanced){display:block}
+#pricing.services-mosaic:not(.is-enhanced)>details+details{margin-top:18px}
+#pricing.services-mosaic.is-enhanced{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;aspect-ratio:1.88;align-items:stretch}
+#pricing.is-enhanced .service-card{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:9px;width:100%;min-width:0;padding:22px;text-align:left;border:1px solid #67604c;background:#24261e;color:var(--ink)}
+#pricing.is-enhanced .service-card-0{grid-area:1/1/3/2}
+#pricing.is-enhanced .service-card-1{grid-area:1/2/2/3}
+#pricing.is-enhanced .service-card-2{grid-area:1/3/2/4}
+#pricing.is-enhanced .service-card-3{grid-area:2/2/3/3}
+#pricing.is-enhanced .service-card-4{grid-area:2/3/3/4}
+.service-card .noir-service-image{object-position:50% 42%}
+.service-card-0 .noir-service-image{object-position:center}
+.service-card-2 .noir-service-image{object-fit:contain;background:#b7b5af}
+.service-card-3 .noir-service-image{object-position:50% 57%}
+.service-card .noir-service-overlay{background:linear-gradient(0deg,#080c07f5 0%,#080c0770 27%,transparent 65%)}
+.service-card .noir-service-title{position:static;order:1;font-size:clamp(24px,2vw,30px);line-height:1.08;color:#fff8ea}
+.service-card-0 .noir-service-title{font-size:clamp(34px,3.2vw,46px)}
+.service-card .noir-service-title small{font-size:11px;margin-top:9px;line-height:1.5}
+.service-card .noir-service-index{order:2;padding-right:24px;font-size:12px;line-height:1.5;letter-spacing:.025em;text-transform:none;color:#f1ddbb}
+.service-card .noir-service-open{left:auto;right:20px;bottom:20px;border:0;padding:0;font-size:0;line-height:1}
+.service-card .noir-service-open>span{font-size:21px}
+.service-card:hover .noir-service-open>span{transform:translate(2px,-2px)}
+.service-card:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.service-price-panel{margin-top:24px;border:1px solid #67604c;background:#1d2118;padding-bottom:24px;scroll-margin-top:20px}
+.service-price-panel[hidden]{display:none}
+.service-price-header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.service-price-header h3{font:32px var(--serif)}
+.service-price-header h3:focus{outline:2px solid var(--gold);outline-offset:5px}
+.service-price-close{min-height:44px;padding:10px 14px;border:1px solid var(--line);white-space:nowrap;font-size:12px;color:var(--gold)}
+.service-price-panel>p{padding-inline:24px;font-size:13px;color:var(--muted);margin:16px 0 0;max-width:980px}
+@media(max-width:1000px) and (min-width:761px){#pricing.services-mosaic.is-enhanced{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,clamp(260px,32vw,320px));aspect-ratio:auto}#pricing.is-enhanced .service-card-0{grid-area:1/1/3/2}#pricing.is-enhanced .service-card-1{grid-area:1/2/2/3}#pricing.is-enhanced .service-card-2{grid-area:2/2/3/3}#pricing.is-enhanced .service-card-3{grid-area:3/1/4/2}#pricing.is-enhanced .service-card-4{grid-area:3/2/4/3}}
+@media(max-width:760px){#pricing.services-mosaic.is-enhanced{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto;aspect-ratio:auto;gap:16px}#pricing.is-enhanced .service-card{grid-area:auto;aspect-ratio:1;padding:21px}#pricing.is-enhanced .service-card-0{aspect-ratio:3/4}.service-card .noir-service-title{font-size:29px}.service-card-0 .noir-service-title{font-size:36px}.service-card .noir-service-index{font-size:12px}.service-price-header{padding:18px 16px;gap:14px;align-items:flex-start}.service-price-header h3{font-size:27px}.service-price-panel>p{padding-inline:16px;font-size:12px}.service-price-close{padding-inline:10px}.service-price-panel{scroll-margin-top:16px}}
+
 /* Owner cover retains its full frame and baked-in wordmark; copy sits below. */
 .noir-scene--cover{min-height:0}
 .noir-scene--cover .noir-scene-image{position:static;inset:auto;z-index:auto;width:100%;height:auto;object-fit:contain;object-position:center}

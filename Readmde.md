@@ -1,3 +1,40 @@
+# Services photo mosaic — 10 December 2026 LOCAL
+
+New local task qs-services-photo-mosaic-local-20261210-v1 on the same attached
+codex/qs-about-cover-20261210-v1, basef36eb149. Owner approved services-layout.jpg
+and five exact originals:8593extensions/8768styling/9499plain care/9504color/5911bio.
+Opaque full-frame WebP480/1120, ten files706810bytes, nativeHEIC→PNG max2240 then
+Pillow13 RGB86/method6/LANCZOS.9499clockwise90 to match upright owner mock; no
+retouch/AI/crop/upscale in assets. Original source hashes/mapping in manifest.
+
+Desktop closed grid1tallleft spanning2rows +4equalright2x2; tablet2columns and
+mobile1column/extensions3:4. Care photo contains entire long hair with neutral
+wall-colored side fields; other photos crop only surrounding context with chosen
+object positions. Existing titles/prices/supplementary copy and arrows retained.
+JS progressively enhances native details into real disclosure buttons and one
+full-width price region below stable grid; heading focus on open, close/Escape
+restore card focus. NoJS keeps five native exclusive details. Every8tables/25price
+rows and both calculator/contact links remain exact base/static/rendered DOM.
+About markup/media/styles outside added service rules and unrelated JS/content/
+backend/forms/measurement/config/security unchanged. No new dependencies in site.
+
+Author real Chrome1440/900/390/320: all5open/close/fullwidth, switch/toggle, Enter/
+Space/Tab/Escape/focus and keyboard horizontal table scroll passed; no page
+overflow. All10WebPs actual browser sampled10000opaque pixels each; native
+desktop/tablet/mobile screenshots inspected. Native fallback5details/8tables/
+25rows works. Temporary metrics/script-disable overrides restored, old80%zoom
+retained. Wrong document-coordinate mobile clip retained as non-PASS history.
+Complete fresh23HTTP all8093local/0API/POST/external. No real form/provider/Google.
+
+New safe exact-static owner preview http://127.0.0.1:8093/#services PID4836.
+Previous8091 serves frozen f36 public archive (PID4439) independently of changing
+worktree; all prior freeze/QA/commits recoverable, unrelated listeners/tabs intact.
+Source/metadata/syntax/scoped preservation checks and standard clean build frozen
+externally in qs-services-mosaic-20261210-v1 with READY, per-file source/archive/
+HTTP proof and port map. Source writer stops after freeze; independent QA and new
+owner local review pending. No push/PR/merge/deploy/Ads/forms/external sends.
+Local CRM required, service notifications disabled.
+
 # About desktop paint repair — 10 December 2026 LOCAL
 
 New handoff evt-owner-07432dd8883fa481b3e5b449, same isolated attached feature
