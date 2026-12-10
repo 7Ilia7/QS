@@ -44,58 +44,12 @@ document.addEventListener('keydown', event => {
   controls[next].focus();
 });
 
-// Manual result gallery: photo controls are siblings of the price disclosure.
-function createServiceWorkGallery(priceButton, slides) {
-  const tile = document.createElement('article');
-  tile.className = 'service-card service-card-0 service-work-gallery';tile.id = 'service-work-gallery';
-  const frame = document.createElement('div');frame.className = 'service-work-frame';
-  frame.setAttribute('role', 'group');frame.setAttribute('aria-label', 'Роботи з нарощування — 5 фотографій');
-  const image = priceButton.querySelector('img');image.draggable = false;
-  priceButton.querySelector('.noir-service-overlay')?.remove();
-  const previous = document.createElement('button'), next = document.createElement('button');
-  previous.type = next.type = 'button';previous.className = 'service-work-prev';next.className = 'service-work-next';
-  previous.setAttribute('aria-label', 'Попередня робота з нарощування');next.setAttribute('aria-label', 'Наступна робота з нарощування');
-  previous.textContent = '‹';next.textContent = '›';
-  const counter = document.createElement('span');counter.className = 'service-work-counter';counter.setAttribute('aria-live', 'polite');counter.setAttribute('aria-atomic', 'true');
-  let index = 0;
-  function show(value) {
-    index = (value + slides.length) % slides.length;
-    for (const attr of ['srcset', 'sizes', 'width', 'height', 'src', 'alt']) image.setAttribute(attr, slides[index].getAttribute(attr));
-    counter.textContent = (index + 1) + ' / ' + slides.length;
-    frame.dataset.slide = String(index);
-  }
-  previous.addEventListener('click', () => show(index - 1));next.addEventListener('click', () => show(index + 1));
-  frame.addEventListener('keydown', event => {
-    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-    event.preventDefault();if (!event.repeat) show(index + (event.key === 'ArrowRight' ? 1 : -1));
-  });
-  let gesture = null;
-  frame.addEventListener('pointerdown', event => {
-    if (!event.isPrimary || event.pointerType !== 'touch' || event.target.closest('button')) return;
-    gesture = {id:event.pointerId, x:event.clientX, y:event.clientY};
-    frame.setPointerCapture(event.pointerId);
-  });
-  frame.addEventListener('pointerup', event => {
-    if (!gesture || gesture.id !== event.pointerId) return;
-    const dx = event.clientX - gesture.x, dy = event.clientY - gesture.y;
-    gesture = null;
-    if (Math.abs(dx) >= Math.max(35, Math.min(60, frame.clientWidth * .12)) && Math.abs(dx) > Math.abs(dy) * 1.35) show(index + (dx < 0 ? 1 : -1));
-  });
-  frame.addEventListener('pointercancel', () => { gesture = null; });
-  priceButton.className = 'service-work-price';
-  frame.append(image, previous, next, counter);tile.append(frame, priceButton);show(0);
-  return tile;
-}
-
 // Services: native details fallback, enhanced stable photo grid and full-width price.
 function setupServiceMosaic() {
   const grid = document.getElementById('pricing'), host = document.getElementById('service-price-panels');
   if (!grid || !host) return;
   const sources = [...grid.querySelectorAll(':scope > details')];
   if (sources.length !== 5 || sources.some(card => !card.querySelector('summary'))) return;
-  const template = document.getElementById('service-work-slides');
-  const slides = template ? [...template.content.querySelectorAll('img')] : [];
-  if (slides.length !== 5) return;
   let active = null;
   const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   function closePrices(restoreFocus = false) {
@@ -131,10 +85,9 @@ function setupServiceMosaic() {
     });
     close.addEventListener('click', () => closePrices(true));
     panel.addEventListener('keydown', event => {if (event.key === 'Escape') {event.preventDefault();closePrices(true);}});
-    entry.tile = index === 0 ? createServiceWorkGallery(button, slides) : button;
     return entry;
   });
-  grid.replaceChildren(...entries.map(entry => entry.tile));host.replaceChildren(...entries.map(entry => entry.panel));grid.classList.add('is-enhanced');
+  grid.replaceChildren(...entries.map(entry => entry.button));host.replaceChildren(...entries.map(entry => entry.panel));grid.classList.add('is-enhanced');
 }
 setupServiceMosaic();
 
