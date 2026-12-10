@@ -1,3 +1,39 @@
+# About desktop paint repair — 10 December 2026 LOCAL
+
+New handoff evt-owner-07432dd8883fa481b3e5b449, same isolated attached feature
+branch codex/qs-about-cover-20261210-v1, descendant of frozen b79261e.
+Independent QA2e40ffd confirmed About1672AVIF had0/14400 nontransparent sampled
+pixels in headful/headless Chrome despite200/decode. Previous author1440 atDPR0.8
+selected1120 and missed full-size paint. Old source/archive/report preserved;
+scratch encoding selected while QA read original; source/8091 changed only after
+actual QA completed/released receipt (prior-QA-terminal.json).
+
+Replace only three AVIF About files/URLs/allowlist entries with opaque RGB WebP.
+Owner PNG hash c282be71 unchanged, full frame/wordmark/portrait retained; Pillow13
+quality88/method6/LANCZOS downscale, no retouch/AI/crop/upscale. Files640x360=41832B,
+1120x630=103146B,1672x941=183022B. Existing About layout/copy/CTA/inset removal,
+CSS/scripts/content/prices/forms/backend/config and every other media unchanged.
+
+Actual final native Chrome via CUA: normal8091/#about1440 CSS/DPR1 selects1672webp,
+14400/14400 opaque, min/maxalpha255,9228 colorful pixels,maxRGB253; same atDPR2.
+390/320 DPR1 select640webp,14400opaque/9348colorful; standalone1120 full frame
+14400opaque/9282colorful. All screenshots inspected;200 image/webp evidence for
+all3assets. Existing80percent zoom preserved; temporary per-tab metrics yielded
+measured DPR1/2 then cleared, no browser flags/settings/security changes.
+Read-only detached OffscreenCanvas sampled actual image; native viewport CDP
+captures used (document-coordinate screenshot clip was blank in scratch and is
+not PASS evidence). Earlier mid-scroll captures retained separately. No persistent
+DOM modifications. No headless author run; coordinator routes independent retest.
+
+Stable safe static owner URL http://127.0.0.1:8091/#about PID96804, original preview
+replaced after QA released; exact public files/no derivatives/backend. Complete
+fresh reload18HTTP all-local/0external/API/POST; earlier73request ring capture
+truncated, retained as partial history only. Scratch8092 retired after checks.
+Source/metadata/standard build and per-file payload/HTTP identity frozen externally
+in qs-about-paint-fix-20261210-v1. Independent fix QA/new owner review PENDING.
+Source writer stopped after freeze; no push/PR/merge/deploy/Ads/provider sends.
+Local CRM required; service notifications disabled.
+
 # About owner cover — 10 December 2026 LOCAL
 
 Isolated codex/qs-about-cover-20261210-v1 from fetched main
