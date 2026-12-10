@@ -778,3 +778,11 @@ Actual local Chrome author checks at1440/1001/1000/900/768/761/760/390/320, JS/n
 
 Safe retained preview `http://127.0.0.1:8095/#services`, PID30628; old8093/8094/source worktrees untouched. Independent exact-build QA and new owner visual review pending. No push/PR/merge/deploy/publicsite/Google/Ads/forms/provider sends. External final freeze/source identity/evidence: `qs-extension-portrait-20261210-v1` under this canonical thread's visualization directory. Source writer stops after freeze; local CRM only.
 
+# 2026-12-10 — studio disclosures and current service pricing, local only
+
+Fresh attached `codex/qs-studio-disclosures-20261210` from verified origin/main d04ccde661393ab00a4b2b6d1a37f90ca14a3a86. Added exact owner disclosure «Послуги під брендом Quality Service Hair надає ФОП Демчук Олена Сергіївна» to contact and privacy. Care card now explains use of MIYA, ORISING, ORGANETHIC та LABEL; disclosed table service names/prices retained. Removed the sole public «Чубчик — 200» row, updated styling card to «Стрижки від 700 ₴ · укладання від 600 ₴», retained «Кінчики без миття — 300». All24remaining rows/8tables equal base, all current public text scanned for removed service/stale headline; historical snapshots untouched.
+
+Actual local Chrome1440/900/390/320: changed copy readable/no page overflow, styling/care open/close/Escape/focus, FOP text in contact/privacy, native noJS320 price fallback checked.20observations,28freshHTTP loopbackGET only/0externalHTTP/POST. Source/metadata checks and existing metadata contract tests PASS; no existing obsolete pricing assertion required alteration. Updated focused manual QA scenario expects8tables24rows. No extra copy-mirror unit test or full unchanged backend suite. Only shipped index/privacy HTML change; CSS/JS/media/backend/forms/measurement/settings/allowlist unchanged.
+
+Safe retained preview http://127.0.0.1:8096/#services, contact/#contact and privacy.html, PID54298. New clean worktree `/Users/a1/.codex/worktrees/qs-studio-disclosures-20261210/QS`; old previews/worktrees preserved. External final source/build/file hashes/selection and READY in `qs-studio-disclosures-20261210-v1` under canonical thread visualizations. Source writer stops after freeze; independent QA/owner review pending. No push/PR/merge/AUTO/server/Ads/forms/providers/external messages; local CRM only.
+
