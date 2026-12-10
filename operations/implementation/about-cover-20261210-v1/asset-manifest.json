@@ -5,23 +5,24 @@
     1672,
     941
   ],
-  "conversion": "macOS sips JPEG quality85, maxDimension640/1120 and full1672; full-frame, only resampling/encoding, no retouch/AI/crop/upscale",
+  "conversion": "macOS sips AVIF quality80 maxDimension640/1120/full1672; full-frame resampling/encoding only, no retouch/AI/crop/upscale",
   "outputs": [
     {
-      "path": "img/optimized/about-cover-1120.jpg",
-      "bytes": 193721,
-      "sha256": "917e95f018ccdce3e2c32a7028e2193a5396df027ed93e03ab078a81e7ec3a37"
+      "path": "img/optimized/about-cover-1120.avif",
+      "bytes": 89847,
+      "sha256": "4773afd9aceace544901146e4e77908a3764b81738a3db2d866a03187d1dacc0"
     },
     {
-      "path": "img/optimized/about-cover-1672.jpg",
-      "bytes": 387733,
-      "sha256": "27ac6d1f4fdf6d05624fb93298f27510d2449f9cce7db2516f5d4364bc3e7f19"
+      "path": "img/optimized/about-cover-1672.avif",
+      "bytes": 178005,
+      "sha256": "f8cfdb70bac2721f49348b4b1e263a18dcbd633356f9ca5ecc02b74784723498"
     },
     {
-      "path": "img/optimized/about-cover-640.jpg",
-      "bytes": 74984,
-      "sha256": "faa170bf37eb646e2f8e64de906b6381eb8d013ccb3d3a8ce3f7d7a31db05b3c"
+      "path": "img/optimized/about-cover-640.avif",
+      "bytes": 35770,
+      "sha256": "2c0ba4b47a9a48800432ada04420471419184218b0e5dc502df6d70183baa18b"
     }
   ],
-  "annotated_reference": "reference only, not shipped"
+  "annotated_reference": "reference only, not shipped",
+  "encoding_note": "Initial JPEG encoding failed unchanged TOKEN scan due standard DHT false positive; final AVIF passed scan, no security code changes."
 }

@@ -3,22 +3,22 @@
 Isolated codex/qs-about-cover-20261210-v1 from fetched main
 abf0be89b40214b710f839f9d39a657fdde675a8 in
 /Users/a1/.codex/worktrees/qs-about-cover-20261210-v1/QS (attached to chat).
-Only #about changed: the owner's verified PNG became responsive full-frame JPEGs
-640/1120/1672 wide via native sips quality85, without retouching/AI/cropping.
+Only #about changed: the owner's verified PNG became responsive full-frame AVIFs
+640/1120/1672 wide via native sips AVIF quality80, without retouching/AI/cropping.
 Original baked-in Quality Service and entire portrait retained. Existing story
 and CTA moved below photo to avoid overlay collision, desktop two columns/mobile
 one column. The bottom-right inset figure/frame/caption and photo shade are
 removed from markup; existing other About copy/principles and CTA unchanged.
 CSS changes scoped to cover/story descendants. Main hero, following sections,
 scripts/content/prices/backend/forms/measurement/config and all old media intact.
-Explicit release allowlist adds only three JPEG assets; owner original/reference
+Explicit release allowlist adds only three AVIF assets; owner original/reference
 remain outside shipped site. Asset provenance in implementation manifest.
 
-Safe exact-static preview http://127.0.0.1:8091/#about PID93262 retained. Public
+Safe exact-static preview http://127.0.0.1:8091/#about PID93875 retained. Public
 allowlist only; preview headers block connect/frame/form, no backend/credentials.
 Actual Chrome CSS1440/900/390/320: image loaded, full frame/contain/static position,
 story below image, inset absent, no horizontal overflow. Existing services CTA
-navigated correctly. Complete captured25HTTP all local/0external/API/POST.
+navigated correctly. Complete captured67HTTP all local/0external/API/POST.
 Browser80percent zoom preserved; viewport compensated then reset; owned new tab
 retained, all old tabs/servers/checkouts untouched. Screenshots are real rendered
 content clips; fixed mobile booking may be visible and initial scrolling captures
@@ -27,6 +27,10 @@ denies fetch preparation, no change to their product source. No form submission,
 consent mutation, provider or production action. Source references/metadata checks
 and exact scope-preservation checks PASS. Standard clean-HEAD build/freeze and
 per-file HTTP proof supplied externally; independent QA and owner review pending.
+Initial JPEG build1d3c42d stopped at credential_pattern: standard DHT table
+bytes matched the token regex. No credential/security code changed. Final
+responsive AVIF encoding avoids that false positive and reduces image bytes;
+source/provenance and real rendered evidence refreshed on final candidate.
 No push/PR/merge/deploy. Local CRM required, service notifications disabled.
 
 # Studio-confirmed FAQ — 10 December 2026 LOCAL
